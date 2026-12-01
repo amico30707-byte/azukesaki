@@ -40,6 +40,7 @@ SUMMARY = os.path.join(OUTDIR, "summary.json")
 
 UA = ("Mozilla/5.0 (compatible; azukesaki-watch/1.0; "
       "+https://azukesaki.jp/ ; info@azukesaki.jp)")
+STATE_VERSION = 2
 TIMEOUT = 30
 PER_HOST_DELAY = 2.0      # 同じサイトへは2秒あける
 WORKERS = 12
@@ -93,7 +94,11 @@ TAG = re.compile(r"<[^>]+>")
 VOLATILE = [
     # 日付・時刻（更新日やカレンダー表示など）
     re.compile(r"(令和|平成)\s*\d+\s*年(\s*\d+\s*月)?(\s*\d+\s*日)?"),
-    re.compile(r"\d{4}\s*[年/.\-]\s*\d{1,2}\s*[月/.\-]\s*\d{1,2}\s*日?"),
+    re.compile(r"(?<![\d\-])(?:19|20)\d{2}\s*[年/.]\s*\d{1,2}\s*[月/.]\s*\d{1,2}\s*日?"),
+    re.compile(r"(?<![\d\-])(?:19|20)\d{2}-(?:0?[1-9]|1[0-2])-(?:0?[1-9]|[12]\d|3[01])(?![\d\-])"),
+    re.compile(r"R\s*\d{1,2}\s*[./]\s*\d{1,2}(\s*[./]\s*\d{1,2})?"),
+    re.compile(r"[\(（]\s*(PDF|Excel|Word|エクセル|ワード)[^)）]{0,30}[\)）]", re.I),
+    re.compile(r"(Today|Yesterday|Total|訪問者数|本日|昨日|累計)\s*[:：]?\s*[\d,]+", re.I),
     re.compile(r"\d{1,2}\s*月\s*\d{1,2}\s*日\s*(\([^)]{1,3}\)|（[^）]{1,3}）)?"),
     re.compile(r"\d{1,2}:\d{2}(:\d{2})?"),
     # 閲覧数・アクセス数
@@ -101,6 +106,11 @@ VOLATILE = [
     # 「ページ番号」「ID」など
     re.compile(r"(ページ番号|記事ID|ページID)\s*[:：]?\s*\d+"),
 ]
+
+
+NOISE_LINE = re.compile(
+    r"^([\d\s,./:：\-–—|・()（）]+|"
+    r"(更新|NEW|New|新着|お知らせ|献立|調達|募集|開催|Copyright|©|この記事を見ている人|手話で電話|人口|世帯数).{0,80})$")
 
 
 def html_to_text(raw: bytes, charset_hint: str | None) -> str:
@@ -117,6 +127,7 @@ def html_to_text(raw: bytes, charset_hint: str | None) -> str:
     if main:
         s = main.group(0)
     s = DROP_BLOCKS.sub(" ", s)
+    s = re.sub(r"<aside\b.*?</aside\s*>", " ", s, flags=re.S | re.I)
     s = re.sub(r"<(br|p|div|li|tr|h\d)\b[^>]*>", "\n", s, flags=re.I)
     s = TAG.sub(" ", s)
     s = html.unescape(s)
@@ -139,7 +150,7 @@ def normalize(text: str) -> str:
     for r in VOLATILE:
         text = r.sub(" ", text)
     lines = [re.sub(r"\s+", " ", ln).strip() for ln in text.splitlines()]
-    return "\n".join(ln for ln in lines if ln)
+    return "\n".join(ln for ln in lines if ln and not NOISE_LINE.search(ln))
 
 
 # ---------- 読みにいく ----------
@@ -160,7 +171,8 @@ def polite_wait(host):
 def fetch(url):
     host = urllib.parse.urlparse(url).hostname or ""
     polite_wait(host)
-    req = urllib.request.Request(url, headers={
+    safe_url = urllib.parse.quote(url, safe=":/?#[]@!$&'()*+,;=%~")
+    req = urllib.request.Request(safe_url, headers={
         "User-Agent": UA,
         "Accept": "text/html,application/xhtml+xml,application/pdf;q=0.9,*/*;q=0.8",
         "Accept-Language": "ja,en;q=0.5",
@@ -193,10 +205,10 @@ def fetch(url):
     norm = normalize(text)
     return {
         "ok": True, "status": status, "final": final, "kind": kind,
-        "hash": hashlib.sha256(norm.encode("utf-8")).hexdigest(),
+        "hash": hashlib.sha256("\n".join(sorted(set(norm.splitlines()))).encode("utf-8")).hexdigest(),
         "length": len(norm),
         "lines": [hashlib.sha1(ln.encode("utf-8")).hexdigest()[:10]
-                  for ln in norm.splitlines()[:400]],
+                  for ln in norm.splitlines()[:3000]],
         "text": norm,
     }
 
@@ -208,7 +220,7 @@ def diff_hint(old_lines, new_text: str, new_lines, limit=8):
     if not old_lines:
         return []
     o = set(old_lines)
-    texts = new_text.splitlines()[:400]
+    texts = new_text.splitlines()[:3000]
     added = [texts[i] for i, h in enumerate(new_lines) if h not in o][:limit]
     removed = len(set(old_lines) - set(new_lines))
     out = [f"＋ {a[:120]}" for a in added]
@@ -230,7 +242,17 @@ def main():
     if args.limit:
         urls = urls[: args.limit]
     now = dt.datetime.now(JST).strftime("%Y-%m-%d %H:%M")
-    first_run = not state
+    # くらべ方を変えたときは、記録をとりなおす（全部が「変わった」と出るのをふせぐ）
+    if state and state.get("_version") != STATE_VERSION:
+        for v in state.values():
+            if isinstance(v, dict):
+                v.pop("hash", None)
+                v.pop("lines", None)
+        rebaseline = True
+    else:
+        rebaseline = False
+    state.pop("_version", None)
+    first_run = (not state) or rebaseline
 
     results = {}
     with cf.ThreadPoolExecutor(max_workers=args.workers) as ex:
@@ -273,9 +295,10 @@ def main():
     # もう使っていない出典は消す（--limit のときは消さない）
     if not args.limit:
         for u in list(state):
-            if u not in refs:
+            if u != "_version" and u not in refs:
                 del state[u]
 
+    state["_version"] = STATE_VERSION
     json.dump(state, open(STATE, "w", encoding="utf-8"),
               ensure_ascii=False, indent=0, sort_keys=True)
 
