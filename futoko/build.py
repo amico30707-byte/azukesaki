@@ -19,11 +19,11 @@ from urllib.parse import urlparse
 import markdown
 
 # ---------------------------------------------------------------- 設定
-SITE_NAME = "まなびば手帖（仮）"  # サイト名（未定）。決まったらここだけ変える
-SITE_URL = "https://example.invalid"  # 本番のドメイン（未定）。決まったらここだけ変える
+SITE_NAME = "いばしょ手帖"  # 2026-12-03 決定
+SITE_URL = "https://example.invalid"  # 本番のドメイン。購入後にここを変える（.jp の予定）
 SITE_SUBTITLE = "学校に行きづらいお子様の、学びの場と相談先さがし"
-OPERATOR = "準備中"  # 運営者
-CONTACT = "準備中"  # 連絡先
+OPERATOR = "株式会社Bright Future Family　藤川海美"  # 運営者（2026-12-03 決定）
+CONTACT = "準備中"  # 連絡先（ドメイン取得後に info@ を用意）
 PRIVATE_PREVIEW = True  # True のあいだは noindex ＋ robots.txt で全体を Disallow
 BUILD_DATE = datetime.date.today().isoformat()
 
