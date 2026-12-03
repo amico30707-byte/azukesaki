@@ -19,24 +19,13 @@
 - なごみの教室（kyoto.tsukuba-kaisei.ed.jp）：学校のトップには「なごみの教室」の記載なし。閉校の知らせもなし。
 - ひだまり（kyoiku-mirai.com）：開ける。いちばん新しいお知らせが2023年10月。閉校の知らせなし。動いているか要注意。
 - ほっとハウス（hothouse.stars.ne.jp）：サイトが応答せず開けない。要確認。
-- 残り（許可の画面に時間内に応答がなく未確認）：
-  https://www.fukushi-hiroba.com
-  https://academy.nijin.co.jp/classroom/nijinacademy-kyoto/
-  https://school.yume.support/kyotonijou/
-  https://reframe-npo.jp/
-  https://kangaroo-house.jimdosite.com/
-  https://www.try-gakuin.com/freeschool/
-  https://clark-jr.jp/campus/kyoto/
-  https://www.daiichigakuin-jr.jp/campus/kyoto/
-  https://kscemes.com/
-  http://www2.gol.com/users/kosa
-  https://tougeshita.localinfo.jp
-  https://mac-shinseijuku.com/
-  https://manabinokyoto.com/
-  https://yuunokaze.jimdofree.com
-  http://www.wesc.or.jp/fs/
-  https://manabinomori.co.jp
-  https://www.chitose-kameoka.com
-  https://yumekaido-kodomokan.org/
-  http://www.zassou2022.com/
+- 残り19サイト（2026-12-03、海美さんがアドレスを貼って許可）：
+  - 開けて、閉校の知らせなし、電話番号も一致：福祉広場、NIJIN金閣寺（2026/11/25更新）、YUME二条、Reframe（くらら庵・ゆらり庵、2026/11/30）、カンガルーハウス（2026/10/15）、クラーク京都（2026/11/30）、第一学院京都、京都教育サポートセンター（2026/10/8）、マナビノ（2026/11/26）、学びの森（2026/12/1）、ちとせ（2026/11/20）、夢街道（2026/12/1）、十色（「令和8年度より十色＆十色プラス」）。
+  - トライ式：フリースクールのページに京都4キャンパスの名前はなし（閉校の知らせもなし）。電話0120-919-439は一致。
+  - 開けたが日付なし：MAC真成塾、祐の風。
+  - 峠下：いちばん新しい投稿が2021年6月。ただし市のシートは令和8年9月1日付なので公開のまま。
+  - わく星学校（www2.gol.com）：サイトが応答せず。市のシートは令和8年7月31日付なので公開のまま。
+  - セイカ学園（wesc.or.jp/fs/）：https と http の間で転送がくり返され開けず。市のシートは令和8年のもの。
+  - ほっとハウス：サイト応答なし。市のシートは令和8年8月25日付なので公開のまま。
+- 判断：ひだまりだけ公開を保留（市のシートが令和7年7月で、令和8年版がない。サイトの更新も2023年10月で止まっている）。公開は68件に。
 - まんなか：ホームページなし（LINE・Instagramのみ）。
