@@ -1,448 +1,994 @@
-# 公式ページの変化チェック（2026-12-07 11:34）
+# 公式ページの変化チェック（2026-12-10 18:41）
 
 - 確認したページ：6950
-- 前回から変わったページ：197
-- 2回つづけて読めなかったページ：550
+- 前回から変わったページ：327
+- 2回つづけて読めなかったページ：544
 - 今回はじめて記録したページ：0
 
 ## 変わったページ
 
 公式ページを開いて、サイトの内容を直す必要があるか確かめてください。
 
-### https://aichi-iryocareji.jp/
-- 記事72：医療的ケア児支援センター一覧・47都道府県の相談窓口
+### http://www.city.kuwana.lg.jp/index.cfm/24,33919,230,379,html
+- 記事353：桑名市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 「児童発達支援事業所等における医療的ケア児受入れ実践報告会」の開催について
-    （なくなった行：1行）
-
-### https://aichi-iryocareji.pref.aichi.jp/
-- 記事229：春日井市の短期入所・日中一時支援
-- 記事293：刈谷市の短期入所・日中一時支援
-- 記事313：安城市の短期入所・日中一時支援
-- 記事316：小牧市の短期入所・日中一時支援
-- 記事386：稲沢市の短期入所・日中一時支援
-
-変わった行の例：
-    ＋ 「児童発達支援事業所等における医療的ケア児受入れ実践報告会」の開催について
-    （なくなった行：1行）
+    ＋ 障害者自立支援審査支払等システムによる審査結果の共有
 
 ### https://ambition-links.co.jp/nursing/
 - 施設：ヘルパーステーションりんくす（kochi-city-links-child-home-accompany）
 
 変わった行の例：
-    ＋ 🍽️りんくすせかんど11月の昼食紹介🍽️
-    ＋ 未分類 101
+    ＋ 社内研修開催しました‼️
+    ＋ 知技心 140
     （なくなった行：2行）
 
-### https://chubujiritu.info/jigyosyo/2180/
-- 施設：COCOKARAおがも（日中一時支援・放課後等デイサービス）（tottori-kurayoshi-cocokara-ogamo-day-therapy）
-- 記事428：倉吉市の短期入所・日中一時支援
+### https://as-natural.com/
+- 施設：多機能型児童発達支援センター As Natural（shizuoka-city-as-natural-medical-therapy）
 
 変わった行の例：
-    ＋ 倉吉市、北栄町、三朝町、その他
-    （なくなった行：1行）
+    ＋ 年末年始休業について NEW
+
+### https://assist-kagosima.com/
+- 施設：アシストかごしま 放課後等デイサービス（kagoshima-city-assist-medical-after-school）
+
+変わった行の例：
+    ＋ 2026.11 今日はイオンでランチの日！🍽️
+    ＋ 2026.11 みんなで楽しむ♪ アシストおはら祭り🏮
+    ＋ 2026.10 みんなで仮装！ハッピーハロウィン🎃
+    ＋ 2026.10 満開のコスモスに囲まれて🌸
+    ＋ 2026.10 紅組・白組に分かれて！アシスト運動会🏅
+    ＋ 2026.11 今日はイオンでランチの日！🍽️
+    ＋ 2026.11 みんなで楽しむ♪ アシストおはら祭り🏮
+    ＋ 2026.10 みんなで仮装！ハッピーハロウィン🎃
+    （なくなった行：5行）
+
+### https://avec-toi-jumonji.net/service/s2/afterschoolday/
+- 施設：ブリエ十文字 児童発達支援・放課後等デイサービス（akita-yokote-briller-therapy）
+
+変わった行の例：
+    （なくなった行：2行）
+
+### https://avec-toi-jumonji.net/service/s2/itiji/
+- 施設：ブリエ十文字 日中一時支援（akita-yokote-briller-day）
+- 記事457：横手市の短期入所・日中一時支援
+
+変わった行の例：
+    （なくなった行：3行）
+
+### https://avec-toi-jumonji.net/service/s2/rainbow/
+- 施設：ブリエ十文字 児童発達支援・放課後等デイサービス（akita-yokote-briller-therapy）
+- 記事457：横手市の短期入所・日中一時支援
+
+変わった行の例：
+    （なくなった行：2行）
+
+### https://carechildnagano.com/chushin-area/cosmocare
+- 施設：ゆうスマイル（nagano-azumino-you-smile-medical-therapy）
+
+変わった行の例：
+    （なくなった行：2行）
+
+### https://carechildnagano.com/chushin-area/cosmocare-2-3
+- 施設：療育センターみらい（nagano-matsumoto-mirai-medical-therapy）
+
+変わった行の例：
+    （なくなった行：2行）
+
+### https://carechildnagano.com/chushin-area/cosmocare-2-4
+- 施設：彩の木 ironoki（nagano-matsumoto-ironoki-medical-therapy）
+
+変わった行の例：
+    （なくなった行：2行）
+
+### https://carechildnagano.com/hokushin-area/cosmocare-2-2
+- 施設：こども発達支援センターBee（nagano-nagano-bee-medical-therapy）
+
+変わった行の例：
+    （なくなった行：2行）
+
+### https://carechildnagano.com/hokushin-area/cosmocare-2-4
+- 施設：さんきっずやしま（大勧進養育院）（nagano-nagano-sankids-yashima-medical-therapy）
+
+変わった行の例：
+    （なくなった行：2行）
+
+### https://carechildnagano.com/hokushin-area/sunrise
+- 施設：サンライズ長野川中島（nagano-nagano-sunrise-kawanakajima-medical-therapy）
+
+変わった行の例：
+    （なくなった行：2行）
+
+### https://carechildnagano.com/nanshin-area/cosmocare-2
+- 施設：児童/放課後のぞうさん茅野（nagano-chino-zousan-medical-therapy）
+
+変わった行の例：
+    （なくなった行：2行）
+
+### https://carechildnagano.com/nanshin-area/cosmocare-2-4
+- 施設：飯田市こども発達センターひまわり（nagano-iida-himawari-medical-therapy）
+
+変わった行の例：
+    （なくなった行：2行）
+
+### https://carechildnagano.com/nanshin-area/cosmocare-2-5
+- 施設：信濃医療福祉センター（通園事業もあ・短期入所・タイムケア）（nagano-shinano-iryo）
+
+変わった行の例：
+    （なくなった行：2行）
+
+### https://carechildnagano.com/nanshin-area/cosmocare-2-6
+- 施設：箕輪町こども発達支援事業所若草園（nagano-minowa-wakakusaen-medical-therapy）
+
+変わった行の例：
+    （なくなった行：2行）
+
+### https://carechildnagano.com/toushin-area/cosmocare
+- 施設：上田市つむぎの家（nagano-ueda-tsumugi-pimd-therapy）
+
+変わった行の例：
+    （なくなった行：2行）
+
+### https://carechildnagano.com/toushin-area/cosmocare-2
+- 施設：上田いずみ園（社会福祉法人カルディア会）（nagano-ueda-izumien-medical-therapy）
+
+変わった行の例：
+    （なくなった行：2行）
+
+### https://chosei-shien.net/information
+- 記事456：茂原市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ すっぱぁふぁ～む
+    ＋ 所在地： 長生郡一宮町一宮2001-1
+    ＋ 電話番号： 0475-36-5111
 
 ### https://chubujiritu.info/jigyosyo/308/
 - 施設：ヘルパーステーションわのわ（tottori-kurayoshi-wanowa-home-out）
 - 記事428：倉吉市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 車輛移送、居宅介護、通院等介助、通院等乗降介助、重度訪問、行動支援、同行援護、移動支援
+    ＋ 通院等介助、通院等乗降介助、重度訪問、行動支援、同行援護、移動支援、車輛移送、居宅介護
     （なくなった行：1行）
 
-### https://ehimepiccolo.wixsite.com/website
-- 施設：多機能型重症心身障がい児（者）施設 ピッコロ（ehime-saijo-piccolo-pimd-therapy）
+### https://city.kashima.ibaraki.jp/soshiki/41/
+- 記事503：鹿嶋市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ ​​こいのぼり 花見
+    ＋ Email fukushi1@city.ibaraki-kashima.lg.jp
+    （なくなった行：1行）
+
+### https://city.kashima.ibaraki.jp/soshiki/9.html
+- 記事503：鹿嶋市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ Email fukushi1@city.ibaraki-kashima.lg.jp
     （なくなった行：1行）
 
 ### https://fukuiicare.wixsite.com/icarecenter
 - 記事72：医療的ケア児支援センター一覧・47都道府県の相談窓口
 
 変わった行の例：
-    ＋ 7 日前
     （なくなった行：1行）
 
-### https://gifu-fukushi.jp/institution/chuno/p3430/
-- 施設：岐阜県立ひまわりの丘第一学園（gifu-seki-himawari-first-child-day-stay）
-- 記事447：多治見市の短期入所・日中一時支援
+### https://hakkousou.or.jp/about.html
+- 施設：八日市場学園 児童発達支援・放課後等デイサービス（chiba-sosa-yokaichiba-child-therapy）
 
 変わった行の例：
-    ＋ 2026年12 月度献立表
+    ＋ 〒289-2178 千葉県匝瑳市安久山310-3
+    ＋ ありのみ学園移転
     （なくなった行：1行）
+
+### https://ibarakihigashi.hosp.go.jp/
+- 施設：国立病院機構 茨城東病院 重症心身障害病棟 短期入所（ibaraki-tokai-nho-pimd-shortstay）
+
+変わった行の例：
+    ＋ 度茨城県特定後方支援医療機関（冬場）の指定について
+    （なくなった行：1行）
+
+### https://icare-shimane.jp/
+- 記事72：医療的ケア児支援センター一覧・47都道府県の相談窓口
+- 記事247：出雲市の短期入所・日中一時支援
+- 記事427：浜田市の短期入所・日中一時支援
+- 記事430：益田市の短期入所・日中一時支援
+- 記事466：安来市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 【排尿ケアを考える会】開催のお知らせ
+    ＋ 医療的ケア児等コーディネーター支援協会 中国ブロック研修のお知らせ
+    （なくなった行：3行）
 
 ### https://ise-shakyo.jp/
 - 施設：日中一時支援 くじらキッズ（mie-ise-kujira-kids-day）
 
 変わった行の例：
-    ＋ 伊勢市みなとふれあいセンター
-    ＋ 勉強・学び, 交流会
-    ＋ わが家を空き家にしないための勉強会 -かみやしろカフェ特別イベント
-    ＋ 1.07 木 ～
-    ＋ 申込 お電話（0596-35-0811）または会場窓口まで
-    ＋ みなとふれあいセンター 1F
-    ＋ シニア, 誰でも
-    ＋ 不要
+    ＋ ふくしなんでも相談会inウエルシア伊勢宮町店
+    ＋ ふくしなんでも相談会inJA伊勢中央支店
+    ＋ ふくしなんでも相談会
+    ＋ 12.14 月 -
+    ＋ 申込 不要
+    ＋ ウエルシア伊勢宮町店様 ウエルカフェ
+    ＋ 誰でも
+    ＋ ふくしなんでも相談会
+    （なくなった行：4行）
+
+### https://ise-shakyo.jp/service/kujira_kids.html
+- 施設：日中一時支援 くじらキッズ（mie-ise-kujira-kids-day）
+- 記事270：伊勢市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ くじらキッズだより( 月１2月号)の公開について
+    ＋ くじらキッズだより( 月１2月号)の公開について
     （なくなった行：1行）
 
 ### https://issya-hug.com/
 - 施設：インクルホームHUG小林（miyazaki-kobayashi-hug-child-therapy）
 
 変わった行の例：
-    ＋ Monday
+    ＋ Thursday
     （なくなった行：1行）
 
 ### https://issya-hug.com/free/inkuru
 - 施設：インクルホームHUG小林（miyazaki-kobayashi-hug-child-therapy）
 
 変わった行の例：
-    ＋ Monday
+    ＋ Thursday
     （なくなった行：1行）
 
 ### https://kazoku.pref.fukuoka.lg.jp/ikeasc/
 - 記事72：医療的ケア児支援センター一覧・47都道府県の相談窓口
 
 変わった行の例：
-    ＋ えん訪問看護ステーション福岡粕屋町
-    ＋ 粕屋町
-    ＋ 訪問看護ステーション誠愛
-    ＋ 大野城市
-    ＋ ミタスホーム
-    ＋ 北九州市
-    ＋ 短期入所
-    ＋ 在宅看護センターReir Chihaya
-    （なくなった行：8行）
+    ＋ 在宅看護センターミモザ
+    ＋ 宗像市
+    ＋ きらきらぼし
+    ＋ 児童発達支援
+    ＋ 訪問看護ステーションれんと
+    ＋ 糸島市
+    ＋ きらら相談支援事業所
+    ＋ 障がい児相談
+    （なくなった行：9行）
 
-### https://kumamoto-children.net/
-- 記事72：医療的ケア児支援センター一覧・47都道府県の相談窓口
-- 記事460：天草市の短期入所・日中一時支援
-
-変わった行の例：
-    ＋ 【公開資料】医療的ケア児の防災さんぽ啓発動画
-    ＋ 【公開資料】医療的ケア児の防災さんぽ啓発動画
-    ＋ 医療的ケア児の防災さんぽ啓発動画を作成しました。どなたでもご視聴いただけます。新しいウインドウが開きます。
-    ＋ 視聴申込は下記URLから
-    ＋ https://docs.google.com/forms/d/e/1FAIpQLSd6AROBk3UR51IKMP0BkAnsbVJ2UBt9Y2OoifIaQI0ZdQFoTg/viewform?usp=dialog
-    ＋ 「医療的ケア児の防災さんぽ啓発動画」のチラシのダウンロードはこちらから。新しいウインドウが開きます。
-    ＋ https://drive.google.com/file/d/1yv6ok_kLGKM4WjgV...
-    ＋ 本セミナーでは、この10年間の歩みを振り返るととも...
-    （なくなった行：7行）
-
-### https://mirai-yosouzu.com/
-- 施設：重症児・者デイサービス ずうーっと（kochi-city-zutto-pimd-medical-after-school）
-- 施設：多機能型プラットホーム・かもべ（みらい予想図）（kochi-city-mirai-kamobe-pimd-day）
+### https://kikuchi-shakyo.or.jp/disability-welfare/
+- 施設：訪問介護ステーションきくち（kumamoto-kikuchi-shakyo-home-out）
 
 変わった行の例：
-    ＋ 🎗️一般財団法人松翁会様より助成金をいた…
+    ＋ つどいの広場「ひだまり」「あいあい」「ひなたぼっこ...
+    ＋ つどいの広場 12月の行事予定表
+    ＋ ひなたぼっこ12月予定表
+    ＋ あいあい12月予定表
+    ＋ ひだまり12月予定表
+    （なくなった行：5行）
+
+### https://loop-houkago.com/
+- 施設：児童発達支援・放課後等デイサービス LOOP（osaka-sumiyoshi-loop-medical-therapy）
+- 施設：児童発達支援・放課後等デイサービス LOOP 住吉店（osaka-sumiyoshi-loop-sumiyoshi-medical-therapy）
+
+変わった行の例：
+    ＋ 🍂✨散歩へ行こう✨🍂
+    ＋ ⛩️住吉大社へ行こう⛩️
+    ＋ 🎃👻ハロウィンパーティー👻🎃
+    ＋ . こんにちはLOOPです🍀 🍁✨室内で紅葉狩りをしました！ 今回は、室内で折り紙の紅葉を使った
+    （なくなった行：4行）
+
+### https://machida-hospital.com/
+- 施設：まちだ丘の上病院 短期入所（障害者ケア）（tokyo-machida-okanoue-medical-shortstay）
+
+変わった行の例：
+    ＋ 度地域医療構想推進事業（中小病院）に関する一般競争入札の実施について
+    ＋ 度地域医療構想推進事業（中小病院）に関する一般競争入札の実施について
+    ＋ 度地域医療構想推進事業（中小病院）に関する一般競争入札の実施について
     （なくなった行：1行）
+
+### https://mamaheart-iwaki.com/introduction/
+- 施設：多機能型重心児者デイサービス どりーむず（fukushima-iwaki-dreams-pimd-therapy）
+- 施設：多機能型重心児者デイサービス かむ（fukushima-iwaki-kamu-pimd-therapy）
+
+変わった行の例：
+    ＋ 佐野 博一
+
+### https://maria-casablanca.com/
+- 施設：マリア・カサブランカ 移動支援（ibaraki-tsukuba-maria-casablanca-child-out）
+
+### https://maria-casablanca.com/services/
+- 施設：マリア・カサブランカ 移動支援（ibaraki-tsukuba-maria-casablanca-child-out）
 
 ### https://miyagichilfa.org/
 - 記事72：医療的ケア児支援センター一覧・47都道府県の相談窓口
 
 変わった行の例：
-    ＋ 3 weeks ago
+    ＋ Page likes: 384
+    ＋ 2 months ago
+    （なくなった行：3行）
 
-### https://nanki-medicalwelfare.com/
-- 施設：南紀医療福祉センター（短期入所・日中一時支援）（wakayama-kamitonda-nanki-iryofukushi-pimd-shortstay-day）
+### https://miyakojima.or.jp/kodomo/
+- 施設：こども発達サポートステーション それいゆ（osaka-miyakojima-soleil-child-therapy）
 
 変わった行の例：
-    ＋ 南紀医療福祉センターの運営母体は、社会福祉法人和歌山県福祉事業団（昭和40年8月設立認可）です。事業団本部は西牟婁郡上富田町にあり、県下8園域（伊都圏域～東牟婁圏域）で福祉事業、公益事業を合わせて74事業所を展開しています。南紀医療福祉セン
+    ＋ 「移動動物園」
+
+### https://nicotto-akita.sakuraweb.com/index.php/home/
+- 施設：多機能型ケアベース にのに（akita-city-ninoni-pimd-medical-stay-therapy）
+
+変わった行の例：
+    ＋ 制作
+    ＋ 視線入力
+    ＋ 音楽を楽しもう
+    ＋ 視線入力
+    ＋ 手浴、足浴
+    ＋ 手足浴
+    ＋ 製作
+    ＋ ハピネッツ
+    （なくなった行：12行）
+
+### https://npobriidge.com/
+- 施設：SMiDデイサービスなな色（特定非営利活動法人BRIIDGE）（niigata-city-smid-nanairo-medical-child-therapy）
+
+変わった行の例：
+    ＋ 【メディア掲載】新潟県社会福祉協議会の広報誌で紹介されました
+    ＋ 新潟東ロータリークラブ様で卓話をさせていただきました
+    （なくなった行：4行）
+
+### https://okjiritsushien.com/
+- 施設：岡山市 移動支援・日中一時支援（okayama-city-out-day）
+
+変わった行の例：
+    ＋ 岡山市の障害者福祉事業所を 990 件掲載しています。
     （なくなった行：1行）
 
-### https://o-ha-na.net/
-- 施設：放課後等デイサービス オハナ（mie-inabe-ohana-pimd-child-therapy）
+### https://parc.medi-care.co.jp/will/
+- 施設：PARCウィル東大阪（osaka-higashiosaka-parc-will-medical-therapy）
 
 変わった行の例：
-    ＋ 12月の吊り飾り⛄️🎄 ⁡ 飛び出す絵のような作品です✨️ ⁡ #放課後等デイサービス #児童発達支
-    ＋ スヌーズレン❄️ 心地よい音楽で綺麗な光💡🩵 #放課後等デイサービス #児童発達支援 #スヌーズ
-    ＋ 2026年も残り1ヶ月。12月と言えばみんなが楽しみにしているクリスマス🎄🎅 施設内にクリスマスツリ
-    ＋ おやつレク🍠 掘ったさつまいもで大学芋を作りました♪ わたがしで残っていたカラフルなざらめを使い、
-    ＋ 見たことありますか🫣 獅子柚子、鬼柚子と言われているそうで、実は柚子の仲間ではないそうです＾＾ 縁起
-    ＋ 感触遊び🍂 #放課後等デイサービス #児童発達支援 #感触遊び #いなべ市大安町
-    ＋ 11月によってこ保々さんにお邪魔して さつまいも掘り体験させていただきました🍠 施設内でも疑似体験
-    （なくなった行：7行）
+    ＋ 【公表】支援プログラムについて
+    ＋ 【公表】支援プログラムについて
+    ＋ その他
+    ＋ 東大阪市「ふれあいの集い」に参加しました！～からあげ大好評で完売！～
+    （なくなった行：3行）
 
-### https://ocoiro-terrace.com/
-- 施設：ここいろてらす（医療型特定短期入所・日中一時預かり）（saitama-kawagoe-cocoiro-terrace-medical-day）
+### https://parc.medi-care.co.jp/will/parcrepo/
+- 施設：PARCルポふしみ（parc）
+- 施設：PARCルポかたの（短期入所）（osaka-katano-parc-repo-child-shortstay）
 
 変わった行の例：
-    ＋ 交響曲第９番
-    ＋ インフルエンザが少しずつ増えている印象です。 うがいと手洗いを励行しましょう。 理事長淺野です...
-    （なくなった行：2行）
-
-### https://osaka-iryocareji.com/
-- 記事72：医療的ケア児支援センター一覧・47都道府県の相談窓口
-- 記事119：東大阪市の短期入所・日中一時支援
-- 記事407：四條畷市の短期入所・日中一時支援
-- 記事424：松原市の短期入所・日中一時支援
-
-変わった行の例：
-    ＋ 第11回 重デイネット全国大会 2026 in 北海道
-    ＋ 医療的ケア児等コーディネーター支援協会 全国大会
-    （なくなった行：4行）
+    ＋ 【公表】支援プログラムについて
+    ＋ 【公表】支援プログラムについて
+    ＋ その他
+    ＋ 東大阪市「ふれあいの集い」に参加しました！～からあげ大好評で完売！～
+    （なくなった行：3行）
 
 ### https://polim-labo.jp/
 - 施設：多機能型事業所 うたたね。（gunma-kiryu-utatane-pimd-medical-therapy）
 
 変わった行の例：
-    ＋ Monday
+    ＋ Thursday
     （なくなった行：1行）
+
+### https://pyon2.jp/
+- 施設：重症児デイサービス ラパン（療育・日中一時支援）（gifu-kakamigahara-lapin-child-therapy-day）
+
+変わった行の例：
+    ＋ Instagram
+    ＋ lapin.pyon2
+    ＋ 各務原市で重症児デイサービスをしています。
+    ＋ みんなでお散歩ビンゴで楽しみました！⁡ ⁡ラパンの近所をみんなでお散歩しながらビンゴに
+    ＋ ありのまま展 ~18日 ⁡ ⁡ ⁡ありのまま展に出展する制作の様子です。⁡ ⁡み
+    ＋ ドッグセラピーを行いました。⁡ ⁡⁡ ⁡可愛いわんちゃん達とお散歩をしたりおやつカウント
+    ＋ 図書館へお出かけに行きました！⁡ ⁡⁡ ⁡たくさんの本📖とふれあい普段のラパンとは違った経
+    ＋ ラパンの9月の天井飾りを紹介します！⁡ ⁡⁡ ⁡ #重症児デイサービス #ラパン #児童発達支援
 
 ### https://raiseup.or.jp/
 - 記事72：医療的ケア児支援センター一覧・47都道府県の相談窓口
 - 記事283：丸亀市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ サーバー運営会社への不正アクセスに関するお知らせ NEW
+    ＋ サーバー運営会社への不正アクセスに関するお知らせ
     （なくなった行：1行）
 
 ### https://ryokkakai.net/midori/
 - 施設：緑ヶ丘療育園 短期入所（hokkaido-sapporo-midorigaoka-pimd-shortstay）
 
 変わった行の例：
-    ＋ 厚生労働大臣が定める掲示事項
-    ＋ 厚生労働大臣が定める掲示事項
+    ＋ 3階療育棟におけるインフルエンザウイルスA型感染症集団発生について
+    （なくなった行：1行）
 
-### https://seifu-kai.or.jp/taiyo/
-- 施設：福祉医療センター太陽の園（短期入所・放課後デイサービス）（saitama-kumagaya-taiyonosono-pimd-shortstay-day）
-- 記事492：行田市の短期入所・日中一時支援
-
-変わった行の例：
-    ＋ 通所事業
-    ＋ さらに、重症心身障害児（者）を対象とした短期入所や通所事業も実施しています。
-    ＋ 通所事業
-    ＋ 在宅で生活されている重症心身障害児（者）とその家族のための通所事業（デイサービス）をご紹介します
-    （なくなった行：4行）
-
-### https://seiyo-syakyo.jp/pages/28/
-- 施設：西予市社会福祉協議会 宇和支所（ehime-seiyo-shakyo-uwa-child-home-accompany）
+### https://shizuoka-saiseikai.jp/department/center/reiwa/
+- 施設：静岡済生会療育センター令和 ショートステイ・日中一時支援（shizuoka-city-saiseikai-reiwa-medical-shortstay）
 
 変わった行の例：
-    ＋ (388KB)
-    ＋ (460KB)
-    ＋ 西予市明浜町高山甲3678番地
-    （なくなった行：2行）
-
-### https://seiyo-syakyo.jp/relays/download/28/481/16/0/?file=/files/libs/882/202604071614551159.pdf
-- 施設：西予市社会福祉協議会 宇和支所（ehime-seiyo-shakyo-uwa-child-home-accompany）
-
-変わった行の例：
-    （なくなった行：467行）
+    ＋ 2027年1月療育講座「まねぇぶ」のご案内
+    （なくなった行：1行）
 
 ### https://sunny-2023.net/
 - 施設：放課後等デイサービスSunny（児童発達支援・放課後等デイサービス）（shiga-hikone-sunny-medical-child-therapy）
 
 変わった行の例：
-    ＋ 、今日は年末大掃除企画第1弾🧹✨️
-    ＋ 今日は季節の飾り作り
-    ＋ 「紙皿クリ
+    （なくなった行：2行）
+
+### https://syu-ikai.jimdofree.com/%E6%96%BD%E8%A8%AD%E7%B4%B9%E4%BB%8B/
+- 施設：恵水園 わくわく棟（日中一時支援）（iwate-kuji-keisuien-wakuwaku-child-day）
+
+変わった行の例：
+    ＋ ※現在、グループホームに空きがございます。
+    ＋ 利用を希望される方は恵水園までお気軽にお問い合わせください。 電話 0194-66-7525
 
 ### https://t-aid.jp/facility/archives/89
 - 施設：ばんそうS＆S 児童部 日中一時支援・短期入所（tokushima-minami-bansou-child-day-shortstay）
 
 変わった行の例：
-    ＋ /blog/blog_comments/captcha/24382944
+    ＋ /blog/blog_comments/captcha/21314932
     （なくなった行：1行）
 
 ### https://thm-kidslab.com/news/1586/2026/04/20/
 - 施設：Team Happiness メディカルケア Kids Lab. 金沢支援室（三口町）（ishikawa-kanazawa-team-happiness-kidslab-medical-therapy）
 
 変わった行の例：
-    ＋ ホームページを公開しました。
-    ＋ 三口支援室 児童発達支援事業所 評価表
-    （なくなった行：3行）
-
-### https://tsunagu-ikeanagasaki.jp/
-- 記事72：医療的ケア児支援センター一覧・47都道府県の相談窓口
-- 記事266：諫早市の短期入所・日中一時支援
-- 記事451：大村市の短期入所・日中一時支援
-- 記事459：島原市の短期入所・日中一時支援
-
-変わった行の例：
-    ＋ 長崎県医療的ケア児等地域支援交流勉強会のお知らせ
+    ＋ 新たにこまつ支援室がオープン！
+    ＋ 見学に来てくださいました。
     （なくなった行：1行）
 
-### https://u-mitte.jp/714-2
-- 施設：重症児者デイサービス プエオウイング（放課後等デイサービス）（hokkaido-obihiro-pueowing-medical-afterschool）
+### https://tsudumi.jp/
+- 施設：鼓ヶ浦つばさ園（児童発達支援センター・放課後等デイサービス）（yamaguchi-shunan-tsubasaen-pimd-therapy）
 
 変わった行の例：
-    ＋ 🎄 もふもふクリスマス制作＆ツリーの飾り付け！
-    （なくなった行：2行）
+    ＋ 【鼓澄苑通所班】「はっぴぃ」の行事の様子
 
 ### https://vs-group.jp/sozokuzei/family-trust/
 - 記事18：親なきあとの準備は何から？今からできること
 
 変わった行の例：
-    ＋ 会社概要
-    （なくなった行：2行）
+    ＋ 相続税の申告期限はいつ？10カ月の数え方と間に合わないときの対処法
+    （なくなった行：1行）
 
-### https://www.aijinkai-reha.jp/patients/tanki/
-- 施設：愛仁会リハビリテーション病院 小児病床「ひまわり」（短期入院・レスパイト入院）（osaka-takatsuki-aijinkai-reha-child-respite-stay）
+### https://www.0909home.jp/
+- 施設：わくわくホーム（nara-tenri-wakuwaku-home-medical-therapy）
 
 変わった行の例：
-    ＋ ※2026年11月申し込み（2027年１月予約）から申し込み方法が変更となっております。
-    ＋ ご不明な点等ございましたら地域医療部（072-683-1212）までお問い合わせ下さい 。
+    ＋ ソーシャルファームの理念とは
+    ＋ わくわくホームが実践する
+    ＋ ソーシャルファームの理念
+    ＋ 子どものケアで、仕事をあきらめなくていい！わくわくホームは、重度障がい児・医療的ケア児（メイト）のための児童発達支援・放課後等デイサービスです。
+    ＋ 子どものケアを担う親もスタッフとして、経験や資格を活かし、ママ友パパ友たちと一緒にメイトたちを支えています。
+    ＋ 子どもたち（メイト）には、安心して過ごせる放課後を。親御さんには、メイトのケアと両立しながら働き続けられる職場環境を。
+    ＋ ソーシャルファームの理念とは
+    ＋ 《 施 設 概 要 》
+    （なくなった行：4行）
+
+### https://www.3raito.com/news/
+- 施設：一般社団法人らいと 日中一時支援（fukui-raito-day）
+
+変わった行の例：
+    ＋ クリスマスツリーもう少しです🎄
+    ＋ クリスマスツリー作りをがんばっています☻
+    ＋ ガーランドやフラップ、バルーンを準備しました。
+    ＋ 選ばれたのは前回の続きでした！
+    ＋ 素敵なプレゼント🎁を作りました。
+    ＋ とっても良い感じです。
+    ＋ ✨次の利用者さんにバトンタッチ✨
+    ＋ クリスマスツリーもう少しです🎄
+    （なくなった行：10行）
+
+### https://www.alice-daycare.com/
+- 施設：ありすの家こどもデイサービス（fukuoka-sawara-alice-medical-child-therapy）
+- 施設：ありすの家こどもデイサービス博多（fukuoka-hakata-alice-medical-child-therapy）
+
+変わった行の例：
+    ＋ 博多 クリスマス🎄
+    （なくなった行：1行）
+
+### https://www.ayumu.jpn.com/
+- 施設：セカンドハウス彩祐結 嶋南の家（チューリップ）（yamagata-yamagata-saiyuyui-tulip-medical-therapy）
+
+変わった行の例：
+    ＋ 嶋南の家 クローバー 26.12.09
+    ＋ アザレア・クローバー 2026年12月
+    ＋ 嶋南の家 スズラン 26.12.09
+    ＋ スズラン・パンジー 2026年12月
+    ＋ 嶋南の家 チューリップ 26.12.08
+    ＋ チューリップ・ヒヤシンス 2026年12月
     （なくなった行：6行）
 
-### https://www.chiba-reha.jp/nursing/ikeajicenter/
-- 記事72：医療的ケア児支援センター一覧・47都道府県の相談窓口
-- 記事239：八千代市の短期入所・日中一時支援
-- 記事288：野田市の短期入所・日中一時支援
-- 記事339：我孫子市の短期入所・日中一時支援
-- 記事359：市原市の短期入所・日中一時支援
-- 記事365：鎌ケ谷市の短期入所・日中一時支援
-- 記事423：木更津市の短期入所・日中一時支援
+### https://www.belly-vns.com/
+- 施設：ベリー看護ステーション（小児訪問看護）（tokushima-tokushima-belly-child-home-nursing-respite）
 
 変わった行の例：
-    ＋ 今年度の実技研修につきましては、定員超過のため申し込みを終了とさせていただきました。
-    （なくなった行：3行）
+    ＋ 徳島の訪問看護・小児訪問看護なら｜ベリー訪問看護ステーション
+    ＋ ベリー訪問看護ステーション
+    （なくなった行：2行）
+
+### https://www.belly-vns.com/flow.php
+- 施設：ベリー看護ステーション（小児訪問看護）（tokushima-tokushima-belly-child-home-nursing-respite）
+
+変わった行の例：
+    ＋ ご利用の流れ・よくある質問｜徳島の訪問看護・小児訪問看護なら｜ベリー訪問看護ステーション
+    （なくなった行：1行）
+
+### https://www.belly-vns.com/home_nursing.php
+- 施設：ベリー看護ステーション（小児訪問看護）（tokushima-tokushima-belly-child-home-nursing-respite）
+
+変わった行の例：
+    ＋ 小児訪問｜徳島の訪問看護・小児訪問看護なら｜ベリー訪問看護ステーション
+    （なくなった行：1行）
+
+### https://www.biwakogakuen.or.jp/kusatsucenter/
+- 施設：びわこ学園医療福祉センター草津（shiga-biwako-kusatsu-shortstay）
+
+変わった行の例：
+    ＋ びわこ学園公式サイトは一時的に、このサイトになります（2026年11月）各インスタグラム...
+    ＋ びわこ学園公式サイトは一時的に、このサイトになります（2026年11月）各インスタグラム...
+    ＋ 公開までの間はこちらのサイトから情報をお伝えします。Instagramも本サイトTOPページ下方から閲覧することができます。
+    （なくなった行：2行）
+
+### https://www.biwakogakuen.or.jp/publics/index/209
+- 施設：びわこ学園医療福祉センター草津（shiga-biwako-kusatsu-shortstay）
+
+変わった行の例：
+    ＋ びわこ学園公式サイトは一時的に、このサイトになります（2026年11月）各インスタグラム...
+    ＋ びわこ学園公式サイトは一時的に、このサイトになります（2026年11月）各インスタグラム...
+    ＋ 公開までの間はこちらのサイトから情報をお伝えします。Instagramも本サイトTOPページ下方から閲覧することができます。
+    （なくなった行：2行）
+
+### https://www.biwakogakuen.or.jp/publics/index/487/
+- 施設：びわこ学園医療福祉センター草津（shiga-biwako-kusatsu-shortstay）
+
+変わった行の例：
+    ＋ びわこ学園公式サイトは一時的に、このサイトになります（2026年11月）各インスタグラム...
+    ＋ びわこ学園公式サイトは一時的に、このサイトになります（2026年11月）各インスタグラム...
+    ＋ 公開までの間はこちらのサイトから情報をお伝えします。Instagramも本サイトTOPページ下方から閲覧することができます。
+    （なくなった行：2行）
+
+### https://www.biwakogakuen.or.jp/publics/index/533/
+- 記事72：医療的ケア児支援センター一覧・47都道府県の相談窓口
+- 記事273：長浜市の短期入所・日中一時支援
+- 記事278：彦根市の短期入所・日中一時支援
+- 記事389：東近江市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ びわこ学園公式サイトは一時的に、このサイトになります（2026年11月）各インスタグラム...
+    ＋ びわこ学園公式サイトは一時的に、このサイトになります（2026年11月）各インスタグラム...
+    ＋ 公開までの間はこちらのサイトから情報をお伝えします。Instagramも本サイトTOPページ下方から閲覧することができます。
+    （なくなった行：2行）
+
+### https://www.biwakogakuen.or.jp/relays/download/313/2527/1151/36043/?file=%2Ffiles%2Flibs%2F36043%2F%2F20260423101346563.pdf
+- 施設：びわこ学園医療福祉センター草津（shiga-biwako-kusatsu-shortstay）
+
+変わった行の例：
+    ＋ びわこ学園公式サイトは一時的に、このサイトになります（2026年11月）各インスタグラム...
+    ＋ びわこ学園公式サイトは一時的に、このサイトになります（2026年11月）各インスタグラム...
+    ＋ 公開までの間はこちらのサイトから情報をお伝えします。Instagramも本サイトTOPページ下方から閲覧することができます。
+    （なくなった行：2行）
+
+### https://www.biwakogakuen.or.jp/relays/download/378/1006/200/32356/?file=%2Ffiles%2Flibs%2F32356%2F202510011815108284.pdf
+- 施設：びわこ学園医療福祉センター草津（shiga-biwako-kusatsu-shortstay）
+
+変わった行の例：
+    ＋ びわこ学園公式サイトは一時的に、このサイトになります（2026年11月）各インスタグラム...
+    ＋ びわこ学園公式サイトは一時的に、このサイトになります（2026年11月）各インスタグラム...
+    ＋ 公開までの間はこちらのサイトから情報をお伝えします。Instagramも本サイトTOPページ下方から閲覧することができます。
+    （なくなった行：2行）
 
 ### https://www.city.abiko.chiba.jp/jigyousha/shogaifukushi/2026nittyu.html
 - 記事339：我孫子市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 取引かけこみ寺（中小企業庁委託事業）
     （なくなった行：1行）
 
 ### https://www.city.abiko.chiba.jp/jigyousha/shogaifukushi/guidehelper.html
 - 記事339：我孫子市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 取引かけこみ寺（中小企業庁委託事業）
-    ＋ 要介護認定調査の業務委託事業者の募集
-    （なくなった行：1行）
+    （なくなった行：2行）
 
 ### https://www.city.abiko.chiba.jp/kenko/shogaishafukushi/josei_service/service/seikatusien.html
 - 記事339：我孫子市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 浸水防止工事の助成制度のご案内
-    ＋ 度我孫子市住宅用設備等脱炭素化促進事業補助金
-    （なくなった行：1行）
-
-### https://www.city.abiko.chiba.jp/kenko/shogaishafukushi/josei_service/service/syougaihukusisa-bisu.html
-- 記事339：我孫子市の短期入所・日中一時支援
-
-変わった行の例：
-    ＋ 布佐地区AED設置場所
+    ＋ 生ごみ処理容器等購入に対する補助
 
 ### https://www.city.abiko.chiba.jp/kenko/shogaishafukushi/josei_service/shogai_teate/fukushiteate.html
 - 記事339：我孫子市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 障害者グループホーム等入居者家賃助成
-    ＋ 子ども食堂
-    ＋ 補装具の給付
+    ＋ 障害者自動車運転免許取得費助成
     （なくなった行：2行）
 
 ### https://www.city.abiko.chiba.jp/kenko/shogaishafukushi/josei_service/shogai_teate/tokuji.html
 - 記事339：我孫子市の短期入所・日中一時支援
 
 変わった行の例：
-    （なくなった行：1行）
+    ＋ 子育て各種相談窓口のご案内
 
 ### https://www.city.abiko.chiba.jp/kenko/shogaishafukushi/josei_service/shogai_teate/tokusyou.html
 - 記事339：我孫子市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 自立支援医療(育成医療）
+    ＋ 子育て各種相談窓口のご案内
+    （なくなった行：1行）
 
 ### https://www.city.abiko.chiba.jp/kosodate/children/hattatsushien/soudan_riyou.html
 - 記事339：我孫子市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 手賀沼公園ミニ鉄道
+    ＋ 自主防災組織
+    ＋ 手賀沼のうなきちさんがマスコットキャラクターに昇格しました
+    ＋ 首都圏向け新ラジオCM「妻想いな夫」編で魅力を発信します！
     （なくなった行：1行）
+
+### https://www.city.abiko.chiba.jp/kosodate/children/hattatsushien/ukaa.html
+- 記事339：我孫子市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 柔道の聖地講道館で我孫子の魅力発信！
+    ＋ 胃がん検診
+
+### https://www.city.adachi.tokyo.jp/shogai/medical-care.html
+- 記事160：足立区の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 東京都医療的ケア児支援ポータルサイト（外部サイトへリンク）
+    ＋ 東京都医療的ケア児ペアレントメンター（外部サイトへリンク）
+    ＋ 小児慢性特定疾病児童等自立支援事業（外部サイトへリンク）
+    ＋ 東京都がんポータルサイト（外部サイトへリンク）
+    （なくなった行：1行）
+
+### https://www.city.aizuwakamatsu.fukushima.jp/docs/2021033100039/
+- 施設：会津若松市 お子様の家・泊まり・日中支援案内（fukushima-aizuwakamatsu-child-home-stay-day-directory）
+- 記事307：会津若松市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 事業所一覧(児童概要版)（R8年12月）[PDF：1.78MB]
+    （なくなった行：1行）
+
+### https://www.city.akashi.lg.jp/fukushi/shougai_fu_ka/shiori/chiki-seikatsu-shienjigyo.html
+- 施設：明石市 移動支援事業（hyogo-akashi-mobility）
+- 施設：ケアサービス あそび心 居宅介護・移動支援（hyogo-akashi-asobigokoro-child-home-out）
+- 記事173：明石市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 重度障害者入院時コミュニケーション事業
+    ＋ 身体障害者手帳、療育手帳、精神障害者保健福祉手帳又は特定疾患医療受給者証等
+    ＋ 市民税課税証明書（申請する日の属する年の に明石市に住民登録をしていなかった方のみ）
+    ＋ FAXやメール、専用フォームでの申請はいつでも可能です。ただし、午後5時40分以降の受信分については、翌開庁日の対応になります。
+    ＋ 事業所一覧
+    ＋ 地域活動支援センター事業所一覧表
+    ＋ 事業所名
+    ＋ 主な障害種別
+    （なくなった行：13行）
+
+### https://www.city.asahikawa.hokkaido.jp/dept/40000000/40150000/pagelist.html
+- 記事146：旭川市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 「第8期旭川市障がい福祉計画・第4期旭川市障がい児福祉計画（素案）」に対する意見等の募集について
+
+### https://www.city.ashikaga.tochigi.jp/health/000054/000284/000675/p001912.html
+- 施設：ホームヘルパーステーション天王（tochigi-ashikaga-tenno-home-helper）
+
+変わった行の例：
+    ＋ 足利市障害福祉サービス等の支給決定基準
+
+### https://www.city.ashikaga.tochigi.jp/health/000054/000284/000675/p001927.html
+- 記事327：足利市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 足利市障害福祉サービス等の支給決定基準
+
+### https://www.city.ashikaga.tochigi.jp/health/000054/000284/000675/p001942.html
+- 記事327：足利市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 足利市障害福祉サービス等の支給決定基準
+
+### https://www.city.ashikaga.tochigi.jp/health/000054/000284/000675/p006583.html
+- 施設：あしかが通園センター（tochigi-ashikaga-tsuen-medical-therapy）
+- 記事327：足利市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 足利市障害福祉サービス等の支給決定基準
+
+### https://www.city.ashikaga.tochigi.jp/office/000003/000029/000107/index.html
+- 記事327：足利市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 足利市障害福祉サービス等の支給決定基準
+
+### https://www.city.atsugi.kanagawa.jp/soshiki/shogaifukushika/index.html
+- 記事226：厚木市の短期入所・日中一時支援
+
+変わった行の例：
+    （なくなった行：1行）
+
+### https://www.city.azumino.nagano.jp/life/5/60/310/
+- 記事400：安曇野市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 除雪
+    （なくなった行：1行）
+
+### https://www.city.azumino.nagano.jp/life/5/60/39/
+- 記事400：安曇野市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 除雪
+    （なくなった行：1行）
+
+### https://www.city.azumino.nagano.jp/soshiki/24/33794.html
+- 記事400：安曇野市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 除雪
+    （なくなった行：1行）
+
+### https://www.city.azumino.nagano.jp/soshiki/24/33802.html
+- 記事400：安曇野市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 除雪
+    （なくなった行：1行）
+
+### https://www.city.azumino.nagano.jp/soshiki/24/33815.html
+- 記事400：安曇野市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 除雪
+    （なくなった行：1行）
+
+### https://www.city.azumino.nagano.jp/soshiki/24/34106.html
+- 記事400：安曇野市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 除雪
+    （なくなった行：1行）
+
+### https://www.city.bunkyo.lg.jp/b018/p003399.html
+- 記事433：下のお子様の出産のとき、障害のあるお子様をどこにあずける？
+- 記事203：文京区の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 地域安心生活支援事業(短期宿泊支援事業・地域生活体験)
+    （なくなった行：2行）
+
+### https://www.city.bunkyo.lg.jp/b018/p003405.html
+- 記事203：文京区の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 地域安心生活支援事業(短期宿泊支援事業・地域生活体験)
+    （なくなった行：2行）
+
+### https://www.city.bunkyo.lg.jp/b018/p003407.html
+- 記事70：レスパイト入院とショートステイの違い・どちらを使う？
+- 記事203：文京区の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 地域安心生活支援事業(短期宿泊支援事業・地域生活体験)
+    （なくなった行：2行）
 
 ### https://www.city.bunkyo.lg.jp/b018/p003461.html
 - 記事203：文京区の短期入所・日中一時支援
 
 変わった行の例：
-    （なくなった行：7行）
+    ＋ 地域安心生活支援事業(短期宿泊支援事業・地域生活体験)
+    （なくなった行：1行）
 
-### https://www.city.chofu.lg.jp/050030/p029038.html
+### https://www.city.bunkyo.lg.jp/b018/p003658.html
+- 記事203：文京区の短期入所・日中一時支援
+
+変わった行の例：
+    （なくなった行：1行）
+
+### https://www.city.bunkyo.lg.jp/b018/p007614.html
+- 記事203：文京区の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ ホーム > 健康・医療・福祉 > 障害者福祉 > 障害福祉サービス等（ホームヘルプサービス・放課後等デイサービス・移動支援等） > 障害者・児の日中一時支援事業
+    ＋ 障害福祉サービス等（ホームヘルプサービス・放課後等デイサービス・移動支援等）
+    ＋ 障害福祉サービス等の種類
+    ＋ 障害福祉サービス等の利用方法
+    ＋ 障害福祉サービス等を利用する際の利用者負担額
+    ＋ サービス等利用計画・障害児支援利用計画について
+    ＋ 地域生活支援事業
+    ＋ 移動支援従事者養成研修
+    （なくなった行：19行）
+
+### https://www.city.bunkyo.lg.jp/b029/p003406.html
+- 記事203：文京区の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 地域安心生活支援事業(短期宿泊支援事業・地域生活体験)
+    （なくなった行：2行）
+
+### https://www.city.chofu.lg.jp/060050/p035024.html
 - 記事225：調布市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 放課後等デイサービス事業
+    ＋ 障害者住宅火災代理・救急代理通報システム
+    ＋ 18歳以上でひとりぐらしをしている重度の心身障害者が対象です。通報機器の貸与、設置その他システムの利用に係る費用は無料ですが、機器の使用に係る電気料金等は、自己負担とします。詳しくはお問合せください。
+    ＋ 緊急事態の発生に伴う発報を受信したとき、電話により利用者の状況を確認のうえ、その内容により119番通報等による関係機関への協力要請を行うとともに、現場派遣員を速やかに現場に派遣して救急隊等の指示に従った対応等の必要な措置を行います。
+    ＋ 火災感知器により異常信号を受信したとき、遅滞なく利用者に電話連絡し、火災発生と判断したときは直ちに消防機関に通報し緊急出動の要請を行うとともに、現場派遣員を速やかに現場に派遣して消防隊等の指示に従った対応等の必要な措置を行います。
+    ＋ 電話連絡が通じないときは、遅滞なく現場派遣員を現場に急行させ、火災の有無の確認を行うとともに、必要と認めた場合は消防機関に通報し、緊急出動の要請を行います。
+    ＋ 保護期間は、原則として、あわせて月7日以内(滝乃川学園宿泊事業は1泊2日を月2回まで)です。
+    （なくなった行：8行）
 
-### https://www.city.fujisawa.kanagawa.jp/kodomo-ss/syougai/iryoutekikeaji.html
-- 記事190：藤沢市の短期入所・日中一時支援
-
-変わった行の例：
-    ＋ 障がい児通所支援事業所のご案内
-
-### https://www.city.fujisawa.kanagawa.jp/kodomo-ss/syougai/midori.html
-- 記事190：藤沢市の短期入所・日中一時支援
-
-変わった行の例：
-    ＋ 障がい児通所支援事業所のご案内
-
-### https://www.city.fujisawa.kanagawa.jp/kodomo-ss/syougai/tuusyosienn.html
-- 記事190：藤沢市の短期入所・日中一時支援
-
-変わった行の例：
-    ＋ 障がい児通所支援事業所のご案内
-
-### https://www.city.fukuyama.hiroshima.jp/soshiki/shogaifukushi/
-- 記事126：福山市の短期入所・日中一時支援
+### https://www.city.fuchu.tokyo.jp/kenko/shogai/shogainoarukata/shienhi.html
+- 記事224：東京都府中市の短期入所・日中一時支援
 
 変わった行の例：
     （なくなった行：2行）
 
-### https://www.city.hachioji.tokyo.jp/kurashi/welfare/001/p031368.html
-- 記事115：八王子市の短期入所・日中一時支援
+### https://www.city.fuchu.tokyo.jp/kosodate/shussan/teate_josei/shogaiteate.html
+- 記事224：東京都府中市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 健康づくり教室の開催（帝京大学との共催事業）
-    ＋ TOKYO縁（エン）ジョイ！eスポーツ大会（2027東京都シニア・コミュニティ交流大会）
-    （なくなった行：2行）
+    ＋ 高齢者補聴器購入費助成事業
+    （なくなった行：1行）
+
+### https://www.city.fuchu.tokyo.jp/shisetu/fukushi/fukushi/syogai.html
+- 記事224：東京都府中市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ このサイトの考え方
+    （なくなった行：3行）
+
+### https://www.city.fuchu.tokyo.jp/shisetu/fukushi/habataki.html
+- 記事224：東京都府中市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 【受付終了】新型コロナウイルス感染症に係る体育施設使用料の還付について
+    （なくなった行：1行）
+
+### https://www.city.funabashi.lg.jp/kenkou/shougaisha/003/01/p135670.html
+- 記事436：市や県が独自にお金を出している「医療型短期入所」の事業まとめ
+- 記事113：船橋市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 【事業者向け】就労選択支援について
+    （なくなった行：1行）
+
+### https://www.city.funabashi.lg.jp/kodomo/support/002/p144719.html
+- 施設：船橋市 医療的ケア児在宅レスパイト（家族の休息）事業（chiba-funabashi-medical-home-respite）
+- 記事431：医療的ケア児の在宅レスパイト、市ごとのちがい
+- 記事113：船橋市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 【募集終了】「子育てのヒントを学ぼう」を開催します
+    （なくなった行：1行）
 
 ### https://www.city.hagi.lg.jp/site/nittyuukatudousa-bisu/
 - 記事461：萩市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 山口県萩健康福祉センター
-    ＋ 山口県萩健康福祉センター
-    ＋ 就労継続支援B型事業所 みち草舎【 #mitikusaya 】
-    ＋ 萩市大字椿東2988-11
-    ＋ 就労継続支援B型事業所 みち草舎
-    ＋ 管理者 原田 愛子
-    ＋ 住所 〒758-0011 萩市大字椿東2998-11
-    ＋ 電話 0838-21-7030 Fax 0838-21-5805
+    ＋ 認知症とともに安心して暮らせるまち萩
+    ＋ のんきな農場Life【 #ogawajigyousyo 】
+    ＋ のんきな農場Work【 #abujigyousyo 】
+    ＋ 【定員】10 【対応エリア】萩市・長門市・阿武町
+    ＋ 【定休日】土曜日及び日曜日、年末年始
+    ＋ みち草舎では、一人ひとりの思いに寄り添い、本人のペースを大切に、安心して通所ができる居場所づくりを目指しています。作業を通して、本人の「できること」を一緒に見つけ、「がんばりすぎなくて大丈夫！」を合言葉に活動しています。働きたいけど不安があ
+    ＋ 管理者 金子 貴子
+    ＋ のんきな農場Life
+    （なくなった行：16行）
 
 ### https://www.city.hagi.lg.jp/site/syougaiji/
 - 施設：子ども発達支援センターからふる（yamaguchi-hagi-colorful-child-therapy-day）
 - 記事461：萩市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 山口県萩健康福祉センター
-    ＋ 山口県萩健康福祉センター
+    ＋ 認知症とともに安心して暮らせるまち萩
+    （なくなった行：1行）
 
 ### https://www.city.hagi.lg.jp/site/syukuhaku/
 - 記事461：萩市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 山口県萩健康福祉センター
-    ＋ 山口県萩健康福祉センター
+    ＋ 認知症とともに安心して暮らせるまち萩
+    ＋ 住所 〒758-0011 萩市大字堀内392-3 シーサイドホーム
+    ＋ 【定員】7（男女共用）
+    ＋ アパートでの生活をしていただきながら、一人暮らしへの実践により近い生活の場として提供しています。​
+    （なくなった行：4行）
 
-### https://www.city.hamada.shimane.jp/www/section/1774498581191/index.html
-- 記事427：浜田市の短期入所・日中一時支援
-
-変わった行の例：
-    （なくなった行：1行）
-
-### https://www.city.ichikawa.lg.jp/soshiki/chi03/
-- 記事219：市川市の短期入所・日中一時支援
+### https://www.city.hidaka.lg.jp/health_welfare/7/service/8175.html
+- 記事528：日高市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 市川市こども発達センター1階遊戯室床修繕の一般競争入札について
+    ＋ ふわりす
+    ＋ 日高市中鹿山523-4
+    ＋ 電話 042-978-9892
+
+### https://www.city.higashimatsuyama.lg.jp/soshiki/31/2212.html
+- 記事481：東松山市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 91,098 人 （男性 45,670人・女性 45,428人）
+    ＋ 44,767 世帯
+    （なくなった行：2行）
+
+### https://www.city.higashimatsuyama.lg.jp/soshiki/31/2214.html
+- 記事481：東松山市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 91,098 人 （男性 45,670人・女性 45,428人）
+    ＋ 44,767 世帯
+    （なくなった行：2行）
+
+### https://www.city.higashimatsuyama.lg.jp/soshiki/31/2224.html
+- 記事481：東松山市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 91,098 人 （男性 45,670人・女性 45,428人）
+    ＋ 44,767 世帯
+    （なくなった行：2行）
+
+### https://www.city.higashimatsuyama.lg.jp/soshiki/31/2231.html
+- 記事481：東松山市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 91,098 人 （男性 45,670人・女性 45,428人）
+    ＋ 44,767 世帯
+    （なくなった行：2行）
+
+### https://www.city.higashimatsuyama.lg.jp/soshiki/31/2248.html
+- 記事481：東松山市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 91,098 人 （男性 45,670人・女性 45,428人）
+    ＋ 44,767 世帯
+    （なくなった行：2行）
+
+### https://www.city.higashimatsuyama.lg.jp/soshiki/31/2249.html
+- 記事481：東松山市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 91,098 人 （男性 45,670人・女性 45,428人）
+    ＋ 44,767 世帯
+    （なくなった行：2行）
+
+### https://www.city.higashimatsuyama.lg.jp/soshiki/31/2265.html
+- 記事481：東松山市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 91,098 人 （男性 45,670人・女性 45,428人）
+    ＋ 44,767 世帯
+    （なくなった行：2行）
+
+### https://www.city.hofu.yamaguchi.jp/soshiki/59/
+- 記事421：防府市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 更新 「第6次防府市障害者福祉長期計画（案）」「防府市障害福祉計画（第8期計画）・防府市障害児福祉計画（第4期計画）（案）」に対するパブリックコメント（意見募集）を実施します
+    ＋ 更新 「第6次防府市障害者福祉長期計画（案）」「防府市障害福祉計画（第8期計画）・防府市障害児福祉計画（第4期計画）（案）」に対するパブリックコメント（意見募集）を実施します
     （なくなった行：1行）
 
 ### https://www.city.iida.lg.jp/soshiki/11/
 - 記事402：飯田市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 度 結のアート作品展（第8回）
+
+### https://www.city.iizuka.lg.jp/shakaijiritsu/kenko/shogaisha/shien/fukushi.html
+- 記事323：飯塚市の短期入所・日中一時支援
+
+変わった行の例：
+    （なくなった行：1行）
+
+### https://www.city.iizuka.lg.jp/soshiki/38/10633.html
+- 記事323：飯塚市の短期入所・日中一時支援
+
+変わった行の例：
+    （なくなった行：1行）
+
+### https://www.city.iizuka.lg.jp/soshiki/38/1725.html
+- 記事323：飯塚市の短期入所・日中一時支援
+
+変わった行の例：
+    （なくなった行：1行）
+
+### https://www.city.iizuka.lg.jp/soshiki/38/2823.html
+- 施設：飯塚市 お子様の移動・日中一時支援（fukuoka-iizuka-child-out-day-support）
+
+変わった行の例：
+    （なくなった行：1行）
+
+### https://www.city.iizuka.lg.jp/soshiki/38/2824.html
+- 施設：飯塚市 お子様の移動・日中一時支援（fukuoka-iizuka-child-out-day-support）
 
 変わった行の例：
     （なくなった行：1行）
@@ -451,164 +997,370 @@
 - 記事266：諫早市の短期入所・日中一時支援
 
 変わった行の例：
-    （なくなった行：1行）
+    ＋ 対話交流会2026～働きたい人×企業～
+    ＋ 対話交流会2026～働きたい人×企業～
 
-### https://www.city.itoigawa.lg.jp/page/1938.html
-- 施設：糸魚川市発達支援センター めだか園（niigata-itoigawa-medaka-child-therapy）
-
-変わった行の例：
-    ＋ 除雪情報 ＜外部リンク＞
-    （なくなった行：1行）
-
-### https://www.city.iwaki.lg.jp/www/section/1441963509412/index.html
-- 記事148：いわき市の短期入所・日中一時支援
+### https://www.city.ishinomaki.lg.jp/cont/10402000/3006/3006.html
+- 記事259：石巻市の短期入所・日中一時支援
 
 変わった行の例：
-    （なくなった行：1行）
+    ＋ 身体障害者手帳又は療育手帳の写し、運転免許証の写し、運転免許の取得に要した経費の支払を証明するもの（領収書等）、世帯全員の所得を証明するもの（又は承諾書）、通帳の写し（本人のもの）
+    ＋ 以上の書類をご用意のうえ、運転免許取得から6カ月以内に窓口で申請してください。
+    ＋ 改造後・・・完了報告書、改造箇所の改造前後の写真、領収書等、通帳の写し（本人のもの）
+    （なくなった行：4行）
+
+### https://www.city.kakamigahara.lg.jp/kenkofukushi/shogaisha/1002562/1002569.html
+- 記事363：各務原市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 男1 女2
+    ＋ 作業療法士×児童発達を得意とする女性相談員×精神専門の看護師で対応します！ 園や、学校生活の悩み、身体の動作など、豊富な経験とリハビリの専門性からお困りごとのお手伝いをします。
+    （なくなった行：2行）
 
 ### https://www.city.kakegawa.shizuoka.jp/gyosei/docs/10092.html
 - 施設：掛川市 お子様の日中一時支援（shizuoka-kakegawa-child-day-support）
 - 記事312：掛川市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 介護給付費算定(加算)に係る体制に関する届出
-    ＋ 東遠地域障がい児者福祉施設ガイドブック
-    ＋ 家族介護教室
-    ＋ 自立支援医療(育成医療)
-    （なくなった行：4行）
+    ＋ 障害者総合支援法について
+    ＋ 在宅サービス
+    （なくなった行：2行）
+
+### https://www.city.kakegawa.shizuoka.jp/gyosei/docs/7668.html
+- 施設：掛川市 お子様の日中一時支援（shizuoka-kakegawa-child-day-support）
+- 記事312：掛川市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 全防災意識を高める 土砂災害避難訓練
+    ＋ 度版 掛川市統計書
+    ＋ FASTALERT及びNewsDigestの運用開始について
+    （なくなった行：1行）
 
 ### https://www.city.kakegawa.shizuoka.jp/gyosei/docs/9043.html
 - 記事312：掛川市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 税の減免・控除
-    （なくなった行：1行）
+    ＋ 精神障がい者への自立支援医療(精神通院)
+    （なくなった行：2行）
 
 ### https://www.city.kamagaya.chiba.jp/download_menu/download_fukushi/shogai.html
 - 記事365：鎌ケ谷市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 市税証明 市税の申告（課税課）
+    ＋ 巣ごもり卵
     （なくなった行：1行）
 
 ### https://www.city.kamagaya.chiba.jp/kenko-fukushi/shougaishafukushi/fukushi_service/service1.html
 - 施設：訪問介護たまゆら（chiba-kamagaya-tamayura-home）
 
 変わった行の例：
-    ＋ 会議
-    ＋ ファイターズ鎌ケ谷スタジアムで冠試合「鎌ケ谷デー」を開催しました！
-    （なくなった行：3行）
+    （なくなった行：2行）
 
-### https://www.city.kimitsu.lg.jp/soshiki/21/
-- 記事475：君津市の短期入所・日中一時支援
+### https://www.city.kashiba.lg.jp/soshiki/18/
+- 記事409：香芝市の短期入所・日中一時支援
 
 変わった行の例：
     （なくなった行：1行）
 
-### https://www.city.kishiwada.lg.jp/site/sub-sitei-idousien/
-- 施設：岸和田市 移動支援・日中一時支援（osaka-kishiwada-child-out-day）
+### https://www.city.kasuga.fukuoka.jp/kosodate/shougai/shougaisha/1012780/index.html
+- 記事392：春日市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ （ 居宅介護事業所 [PDFファイル／141KB] / 重度訪問介護事業所[PDFファイル／118KB] / 行動援護事業所 [PDFファイル／58KB] / 同行援護事業所 [PDFファイル／91KB] / 日中活動・短期入所事業所 [P
+    ＋ 筑紫地区地域生活支援拠点等整備事業 事業所説明会を開催しました
+    ＋ アーカイブ配信
+    ＋ （木曜日）に、この事業の制度の趣旨や手続き上の注意点などを周知し、質の高いサービス提供と地域連携を促進するための情報提供を目的に、筑紫地区の障がい福祉サービス事業所を対象に説明会を開催しました。
+    ＋ 事業者向けガイドラインと合わせて確認してください。
+    ＋ 筑紫地区地域生活支援拠点等整備事業 事業者向けガイドライン
+    ＋ 事業所説明会 アーカイブ配信 （外部リンク）
+
+### https://www.city.kasugai.lg.jp/kenko/syogai/hukushisoudansyouryaku/index.html
+- 記事229：春日井市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ また、各種専門相談、窓口相談などの利用方法、相談に関する事業や相談員、障害福祉関係団体などの詳しい情報は、下記からご覧になれます。
+    （なくなった行：10行）
+
+### https://www.city.kasugai.lg.jp/kenko/syogai/index.html
+- 記事229：春日井市の短期入所・日中一時支援
+
+変わった行の例：
+    （なくなった行：2行）
+
+### https://www.city.kawachinagano.lg.jp/soshiki/7/1301.html
+- 記事391：河内長野市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ ※所得制限額
+    ＋ 障がい者の人で扶養人数のない場合：所得額491万8千円
+    ＋ 扶養親族等1人につき、38万円加算
+    ＋ 老人扶養親族等1人につき、さらに10万円加算
+    ＋ 特定扶養親族1人につき、さらに25万円加算
+    ＋ から翌年の までの新しい医療証は、対象者本人の所得が分かり次第、引き続き対象となる方には、10月中旬頃に自動的にお送りします。
+    ＋ 医療証をお送りするためには、 対象者本人の前年所得が必須 であるため、住民税の所得申告をお願いいたします。
+    ＋ 所得がない場合でも0円での申告をお願いいたします。
+    （なくなった行：5行）
+
+### https://www.city.kimitsu.lg.jp/soshiki/21/1634.html
+- 施設：君津市 お子様の移動・日中一時支援（chiba-kimitsu-child-out-day-support）
+
+変わった行の例：
+    ＋ 身体、知的障がい者（児）で、日中一時的に見守り等の支援を行います。 【PDF】君津市日中一時支援事業_契約事業所一覧（ 現在） [PDFファイル／188KB]
     （なくなった行：1行）
 
-### https://www.city.kokubunji.tokyo.jp/shisetsu/hoken/shougaisha/1003864.html
-- 記事380：国分寺市の短期入所・日中一時支援
+### https://www.city.kimitsu.lg.jp/soshiki/21/89667.html
+- 施設：君津市 お子様の移動・日中一時支援（chiba-kimitsu-child-out-day-support）
 
 変わった行の例：
-    ＋ 障害者センターは の設置から築20年以上が経過し、施設全体の老朽化や設備等の更新時期を迎えたため、大規模改修工事を実施することとなりました。
-    ＋ 工事期間中（ ～ 夏頃（予定））は2か所で事業を実施します。
-    ＋ 国分寺市光町3-13-20
-    ＋ 障害者センター（泉町）042-321-1212 障害者センター（光町）042-501-6750 地域活動支援センター・つばさ 042－501-6753
-    ＋ 【障害者センター（泉町）】
-    ＋ 【障害者センター（光町）】
-    ＋ JR中央線国立駅北口徒歩16分
-    ＋ ぶんバス西町ルート 光公民館下車 徒歩1分
-    （なくなった行：19行）
+    ＋ 【PDF】君津市移動支援事業_契約事業所一覧（ 現在） [PDFファイル／142KB]
+    （なくなった行：1行）
 
-### https://www.city.kure.lg.jp/soshiki/56/
+### https://www.city.kishiwada.lg.jp/soshiki/105/
+- 記事210：岸和田市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 掲載 【支援者向け】若年性認知症支援 実践シェアミーティングの開催のご案内
+    ＋ 掲載 【支援者向け】若年性認知症支援 実践シェアミーティングの開催のご案内
+    ＋ 【支援者向け】若年性認知症支援 実践シェアミーティングの開催のご案内
+    （なくなった行：1行）
+
+### https://www.city.kitakyushu.lg.jp/ho-huku/17600187.html
+- 記事10：相談支援事業所とは？障害児の探し方と選び方
+
+変わった行の例：
+    ＋ 障害福祉サービス等を受けるための手続き
+    ＋ 障害福祉サービス等を受けるための手続き 掲載ページに遷移します
+    （なくなった行：5行）
+
+### https://www.city.kodaira.tokyo.jp/kurashi/127/127195.html
+- 施設：小平市 お子様の居宅介護・移動支援・日中一時支援（tokyo-kodaira-child-home-out-day-system）
+
+変わった行の例：
+    ＋ 障がい者のしおり( 版・テキストデータ) （TXT 134.2KB）
+    （なくなった行：1行）
+
+### https://www.city.kodaira.tokyo.jp/kurashi/files/127195/127195/att_0000001.pdf
+- 施設：小平市 お子様の居宅介護・移動支援・日中一時支援（tokyo-kodaira-child-home-out-day-system）
+
+変わった行の例：
+    ＋ 美 園 町 ３ -1-１
+    ＋ （１０）医療的ケア児等相談窓口
+    ＋ （１１）重症心身障がい児（者）等在宅レスパイト事業
+    ＋ （１２）その他の事業
+    ＋ ② 医療保険の資格が確認できる書類（「資格確認書」、 「資格情報のお知ら
+    ＋ せ」、マイナポータルからダウンロードした「資格情報画面」など
+    ＋ ③ 年度の に小平市に住民票がない方は、住民税課税・非課税証明書
+    ＋ 審査の結果、認定になる方へは「○障 受給者証」を交付するので、保険診療
+    （なくなった行：147行）
+
+### https://www.city.kuki.lg.jp/kenko/shogai/supportbook/1004075.html
+- 記事304：久喜市の短期入所・日中一時支援
+
+変わった行の例：
+    （なくなった行：1行）
+
+### https://www.city.kure.lg.jp/soshiki/56/shougaijigyousho-list.html
 - 記事187：呉市の短期入所・日中一時支援
 
 変わった行の例：
+    ＋ ・障害児通所支援サービス一覧（ 現在） [PDFファイル／413KB]
     （なくなった行：1行）
+
+### https://www.city.kusatsu.shiga.jp/fukushikenko/shogaisha/oshirase/fukushicenter.html
+- 記事218：草津市の短期入所・日中一時支援
+
+変わった行の例：
+    （なくなった行：1行）
+
+### https://www.city.kusatsu.shiga.jp/fukushikenko/shogaisha/seido/idoshien.html
+- 記事218：草津市の短期入所・日中一時支援
+
+変わった行の例：
+    （なくなった行：2行）
 
 ### https://www.city.kusatsu.shiga.jp/kosodate/kosodatesodan/hattatsushien/kyuufuhi.html
 - 記事218：草津市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ このページを見ている人は
-    ＋ こんなページも見ています
+    （なくなった行：2行）
+
+### https://www.city.kuwana.lg.jp/shogaifukushi/kenkou/shougaisha/24-10931-230-379.html
+- 記事353：桑名市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 障害者自立支援審査支払等システムによる審査結果の共有
+
+### https://www.city.maebashi.gunma.jp/soshiki/fukushibu/shogaifukushi/gyomu/4/4205.html
+- 施設：前橋市 居宅介護（ホームヘルプ）（maebashi-city-home-care）
+
+変わった行の例：
+    ＋ 上毛病院（医療法人中沢会）（短期入所 空床型）
+    ＋ 介護老人保健施設けやき苑（医療法人中沢会）（短期入所 空床型）
+    ＋ FrontBridge-みらいLab（FrontBridge-みらいLab合同会社）（児童発達支援/放課後等デイサービス）
+    ＋ 日だまり（株式会社おひるね5）（居宅介護/重度訪問介護）
+    ＋ ユースタイルホーム前橋共同生活援助（ユースタイルラボラトリー株式会社）（共同生活援助）
+    ＋ グループホームひまわり（一般社団法人GPA）（共同生活援助）
+    （なくなった行：6行）
+
+### https://www.city.maizuru.kyoto.jp/soshiki/11-5-0-0-0_1.html
+- 記事280：舞鶴市の短期入所・日中一時支援
+
+変わった行の例：
+    （なくなった行：1行）
 
 ### https://www.city.matsudo.chiba.jp/kenko_fukushi/shougaifukushi/kakushuteate/teate/sinsinsyougaiji.html
 - 記事200：松戸市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 重度心身障害者医療費の助成
     （なくなった行：1行）
 
 ### https://www.city.matsudo.chiba.jp/kenko_fukushi/shougaifukushi/kakushuteate/teate/syougaiji.html
 - 記事200：松戸市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 補装具の交付・修理
-    （なくなった行：3行）
+    ＋ 心身障害者一時介護料の助成
+    ＋ 在宅人工呼吸器使用者への非常用電源購入費用補助
 
 ### https://www.city.matsudo.chiba.jp/kenko_fukushi/shougaifukushi/kakushuteate/zaitaku/itijikaigoryou.html
 - 記事200：松戸市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 自動車燃料費の助成
-    ＋ 重度心身障害者医療費の助成
-    ＋ 医療的ケアを必要とする人への支援サービス
-    （なくなった行：3行）
+    ＋ ふるさと納税ワンストップ特例制度
+    ＋ ノロウイルス食中毒警報の発令について（ 度）
+    （なくなった行：2行）
 
 ### https://www.city.matsudo.chiba.jp/kenko_fukushi/shougaifukushi/oshirase/ikeaservice.html
 - 記事200：松戸市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 法面等修繕計画について
-    ＋ かおり小児科
-    ＋ 大人の予防接種
-    ＋ 新市立病院建設関連補正予算が可決されました
-    （なくなった行：1行）
+    （なくなった行：2行）
 
 ### https://www.city.matsudo.chiba.jp/kenko_fukushi/shougaifukushi/oshirase/kyotengoannai.html
 - 記事200：松戸市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ ふるさと納税ワンストップ特例制度
-    ＋ 「松戸市暴力団排除条例」について
-    ＋ 家屋に対する固定資産税の減額措置
-    ＋ まつど市議会
+    ＋ 公募型プロポーザルについて
+    ＋ 産婦人科（婦人科）
+    ＋ 心身障害者一時介護料の助成
+    （なくなった行：5行）
 
 ### https://www.city.matsudo.chiba.jp/kenko_fukushi/shougaifukushi/shougaiservice/tiikiseikatushienn.html
 - 施設：しろつめぐさの丘（医療的ケア児日中一時支援）（chiba-matsudo-shirotsumegusa-medical-day）
 - 記事200：松戸市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 障害者訪問理容出張費の助成
-    ＋ 心身障害者一時介護料の助成
-    ＋ 障害者住宅改修助成
-    ＋ 磁気ループの貸出について
-    ＋ 手話通訳者等の設置と派遣
+    ＋ 松戸市立図書館
+    ＋ 障害福祉課
+    ＋ 計画相談のしおり・サービス支給決定基準
+    ＋ 国保連請求業務に係る各種様式（過誤申立書等）について
     （なくなった行：4行）
 
 ### https://www.city.matsudo.chiba.jp/shisei/organization/hukusityoujubu/syougaifukusi.html
 - 記事200：松戸市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 家庭ごみの分別早見表
-    ＋ 生活保護
-    ＋ 障害福祉サービス
-    （なくなった行：3行）
+    ＋ 家庭ごみの分別早見表「さ行(「さ」から「そ」)」
+    ＋ サービスの利用の仕方
+    （なくなった行：2行）
+
+### https://www.city.matsusaka.mie.jp/site/syougai-wel/iryouteki.html
+- 記事257：松阪市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ Post
+    （なくなった行：2行）
+
+### https://www.city.matsusaka.mie.jp/site/syougai-wel/kamiomutsu.html
+- 記事257：松阪市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ Post
+    （なくなった行：2行）
+
+### https://www.city.matsusaka.mie.jp/site/syougai-wel/marbelliten.html
+- 記事257：松阪市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ Post
+    （なくなった行：2行）
+
+### https://www.city.matsusaka.mie.jp/site/syougai-wel/nicchuuitiji-heikyuu.html
+- 記事257：松阪市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ Post
+    （なくなった行：2行）
+
+### https://www.city.matsusaka.mie.jp/site/syougai-wel/riyou-tebiki.html
+- 施設：松阪市 日中一時支援（mie-matsusaka-day-support-system）
+- 記事257：松阪市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ Post
+    （なくなった行：2行）
+
+### https://www.city.matsusaka.mie.jp/site/syougai-wel/shogai-service-sinseisho.html
+- 施設：松阪市 日中一時支援（mie-matsusaka-day-support-system）
+- 記事257：松阪市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ Post
+    （なくなった行：2行）
+
+### https://www.city.matsusaka.mie.jp/site/syougai-wel/siori.html
+- 記事257：松阪市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ Post
+    （なくなった行：2行）
+
+### https://www.city.matsusaka.mie.jp/site/syougai-wel/syouji.html
+- 記事257：松阪市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ Post
+    （なくなった行：2行）
+
+### https://www.city.matsusaka.mie.jp/site/syougai-wel/takushii.html
+- 記事257：松阪市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ Post
+    （なくなった行：2行）
+
+### https://www.city.matsusaka.mie.jp/site/syougai-wel/tikastu-gaido.html
+- 記事257：松阪市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ Post
+    （なくなった行：2行）
+
+### https://www.city.matsusaka.mie.jp/site/syougai-wel/tuusyo.html
+- 記事257：松阪市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ Post
+    （なくなった行：2行）
+
+### https://www.city.matsusaka.mie.jp/site/syougai-wel/zigyousho.html
+- 記事257：松阪市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ Post
+    （なくなった行：2行）
+
+### https://www.city.matsusaka.mie.jp/soshiki/28/
+- 記事257：松阪市の短期入所・日中一時支援
+
+変わった行の例：
+    （なくなった行：1行）
 
 ### https://www.city.matsuyama.ehime.jp/kurashi/fukushi/shogai/jigyousitei/oshirase/jigyousyoichiran.html
 - 施設：松山市 移動支援・日中一時支援（ehime-matsuyama-mobility-day）
 
 変わった行の例：
-    ＋ 【参加受付終了】「第18回まつやま子ども読書フォーラム」を開催します
-    ＋ 会計事務局
-    ＋ 松山市議会
+    ＋ 第10回議会報告会の参加者を募集します
+    ＋ 三津浜地区シェアショップ「みつのわA・B・D区画」の出店者を募集します
+    ＋ 松山市障害児通所支援事業所一覧
     （なくなった行：3行）
 
 ### https://www.city.matsuyama.ehime.jp/kurashi/fukushi/shogai/service/sa-bisunosyurui.html
@@ -616,210 +1368,298 @@
 - 施設：在宅ケアセンターひなたぼっこ 日中一時支援（ehime-matsuyama-hinatabokko-day）
 
 変わった行の例：
-    ＋ 食中毒が発生しました
-    ＋ 作業員（フルタイム／会計年度任用職員）を募集します（人事課）
-    （なくなった行：3行）
+    ＋ 長寿祝品支給事業
+    ＋ 申請書ダウンロード
+    ＋ 【結果公表】松山市特定乳児等通園支援事業の運営に関する基準を定める条例（案）に対する意見を募集します
+    （なくなった行：2行）
+
+### https://www.city.matsuyama.ehime.jp/kurashi/fukushi/shogai/service/service_hutan.html
+- 施設：松山市 居宅介護（ホームヘルプ）（ehime-matsuyama-home-care）
+
+変わった行の例：
+    ＋ このページを見ている人はこんなページも見ています
+    ＋ 振替え休園日
+    ＋ 全国体力・運動能力、運動習慣等調査
+    ＋ 五明幼稚園
+
+### https://www.city.mima.lg.jp/gyosei/docs/23621.html
+- 施設：美馬市 お子様の移動支援・日中一時支援（tokushima-mima-child-out-day）
+
+変わった行の例：
+    ＋ 障がい福祉サービス
+    ＋ 美馬市国保の特定健診
+    ＋ 個人市・県民税
+    ＋ 市県民税（個人住民税）の特別徴収実施について
 
 ### https://www.city.mima.lg.jp/gyosei/docs/23632.html
 - 施設：美馬市 お子様の移動支援・日中一時支援（tokushima-mima-child-out-day）
 
 変わった行の例：
-    ＋ 史跡郡里廃寺跡保存活用計画を策定しました
-    （なくなった行：1行）
+    ＋ 教室・相談
+    ＋ 健康に関する計画
+    ＋ 医療費助成制度
+    ＋ 直営診療施設
+    ＋ その他
+    （なくなった行：5行）
 
-### https://www.city.minato.tokyo.jp/soshiki/shogaisha.html
-- 記事202：港区の短期入所・日中一時支援
+### https://www.city.mima.lg.jp/gyosei/docs/23636.html
+- 施設：美馬市社協脇町ホームヘルパーステーション（tokushima-mima-shakyo-wakimachi-child-home）
 
 変わった行の例：
-    ＋ （港区ペアレントメンター事業）第３回ペアレントメンター茶話会のご案内
-    （なくなった行：1行）
+    ＋ 地域包括支援センター
+    （なくなった行：2行）
+
+### https://www.city.minoh.lg.jp/syougaifukushi/r8koubo.html
+- 記事308：箕面市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 消防団員貸与防火服一式にかかる一般競争入札の実施について
 
 ### https://www.city.mitaka.lg.jp/c_service/034/034768.html
 - 記事235：三鷹市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 「地域の担い手（有償ボランティア）の登録会」のご案内
-    ＋ 「理学療法士と一緒に学ぶ」転倒予防教室
-    ＋ ホームヘルパーのための精神障がい者支援基礎講座
-    ＋ 講座「海馬 ”記憶の司令塔” を活性化! 」参加者募集（10月）
+    ＋ 東多世代交流センター手作りの会「お正月のリース」
+    ＋ 東多世代交流センター「手作りの会 指編みのあやとり」
+    ＋ 三鷹いきいきプラス無料パソコン初級講座
+    ＋ 地域ケアネットワーク主催のサロンに参加しませんか（12月）
+    ＋ 知的・精神障がい者ガイドヘルパー養成研修への参加者を募集
     （なくなった行：5行）
 
 ### https://www.city.mitaka.lg.jp/c_service/064/064337.html
 - 記事235：三鷹市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 三鷹市発達障がい相談会
-    ＋ 相談サロン くらしの情報交換会＠北野
-    ＋ やまなか健康教室（12月）
+    ＋ 三鷹市北野ハピネスセンター クリスマスコンサート
+    ＋ 家族介護者サポート講座「毎日のケアに役立つ実技を学ぶ」
+    ＋ 度【後期】体力・脳力アップ教室
+    ＋ 知的・精神障がい者ガイドヘルパー養成研修への参加者を募集
     （なくなった行：4行）
 
 ### https://www.city.mitaka.lg.jp/c_service/064/064338.html
 - 記事235：三鷹市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 三鷹市発達障がい相談会
-    ＋ こもれび ほっと・サークル「ハンドベル・トーンチャイム」
-    ＋ やまなか健康教室（12月）
-    ＋ 三鷹いきいきプラス無料パソコン初級講座
-    ＋ シニアのまるごと相談サロン（12月）
-    （なくなった行：6行）
+    ＋ 講座「海馬 ”記憶の司令塔” を活性化! 」参加者募集（10月）
+    ＋ 相談サロン くらしの情報交換会＠北野
+    ＋ 度【後期】体力・脳力アップ教室
+    ＋ 家族介護者サポート講座「毎日のケアに役立つ実技を学ぶ」
+    ＋ 高齢者駅前なんでもカフェ
+    （なくなった行：5行）
 
 ### https://www.city.mitaka.lg.jp/c_service/064/064339.html
 - 記事235：三鷹市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 連雀おひとりさまのおしゃべり会＆個別相談会（12月）
-    ＋ 知的・精神障がい者ガイドヘルパー養成研修への参加者を募集
-    ＋ 度【後期】体力・脳力アップ教室
-    ＋ ホームヘルパーのための精神障がい者支援基礎講座
-    （なくなった行：5行）
+    ＋ 東多世代交流センター「手作りの会 指編みのあやとり」
+    ＋ シニアのまるごと相談サロン（12月）
+    ＋ 家族介護者サポート講座「毎日のケアに役立つ実技を学ぶ」
+    ＋ 三鷹市高次脳機能障がい相談会
+    （なくなった行：4行）
 
 ### https://www.city.mitaka.lg.jp/c_service/064/064427.html
 - 記事235：三鷹市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 相談サロン くらしの情報交換会＠北野
-    ＋ 三鷹市北野ハピネスセンター クリスマスコンサート
-    ＋ 東多世代交流センター「手作りの会 指編みのあやとり」
-    ＋ 「地域の担い手（有償ボランティア）の登録会」のご案内
-    （なくなった行：4行）
+    ＋ 講座「海馬 ”記憶の司令塔” を活性化! 」参加者募集（10月）
+    ＋ 東多世代交流センター手作りの会「お正月のリース」
+    ＋ 高齢者駅前なんでもカフェ
+    ＋ 三鷹市発達障がい相談会
+    ＋ 楽しく「ながら運動体験会」 参加グループ募集のお知らせ
+    （なくなった行：5行）
 
 ### https://www.city.mitaka.lg.jp/c_service/095/095788.html
 - 記事235：三鷹市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ はじめてのすくすくひろば見学会
-    ＋ 家庭教育学級（中原小学校・東台小学校合同開催）
-    ＋ あかちゃんでまえとしょかん にこにこ
-    ＋ 保育園であそびましょ 【1月の予定】
+    ＋ すくすくひろば 育児講座「ことばの芽を育てる親子の関わり方」
+    ＋ 西多世代交流センター父親講座「子育てで輝くパパへ！楽しく学ぶ＆遊ぶ時間」
+    ＋ おやこひろば事業「おやこでよってチョコっとあっぷるーむ（12月）」
+    ＋ すくすくひろば 年齢別あそびましょ 12月
     （なくなった行：5行）
 
 ### https://www.city.mitaka.lg.jp/c_service/095/095789.html
 - 記事235：三鷹市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ あそびとおしゃべりの会 12月
-    ＋ 親子ひろばひよこ育児講座「ふれあい親子体操」
-    ＋ 第4回 中原小学校建替え地域説明会
-    ＋ 親子ひろばひよこ育児講座「音を感じながら親子であそぼう」
-    ＋ 西多世代交流センター父親講座「子育てで輝くパパへ！楽しく学ぶ＆遊ぶ時間」
+    ＋ はじめてのすくすくひろば見学会
+    ＋ 読書犬となかよくなろう「わん！だふる読書体験スペシャル」
+    ＋ みたかスクール・コミュニティ講座
+    ＋ すくすくひろば 年齢別あそびましょ 12月
+    ＋ 就園前の子ども向け「いちにちどうぶつむら」開催します
     （なくなった行：6行）
 
 ### https://www.city.mitaka.lg.jp/c_service/095/095791.html
 - 記事235：三鷹市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ すくすくひろば 年齢別あそびましょ 12月
-    ＋ 第4回 中原小学校建替え地域説明会
-    ＋ あそびとおしゃべりの会 12月
-    ＋ すくすくひろば 4カ月までの赤ちゃんあつまれ（12月）
-    ＋ 西多世代交流センター父親講座「子育てで輝くパパへ！楽しく学ぶ＆遊ぶ時間」
-    （なくなった行：6行）
+    ＋ 親子ひろばひよこ育児講座「音を感じながら親子であそぼう」
+    ＋ むらさき子どもひろば 乳幼児対象のイベント（ ）
+    ＋ 親子ひろばひよこ育児講座「ふれあい親子体操」
+    ＋ 読書犬となかよくなろう「わん！だふる読書体験スペシャル」
+    （なくなった行：5行）
 
 ### https://www.city.mitaka.lg.jp/c_service/095/095850.html
 - 記事235：三鷹市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ わん！だふる読書体験
-    ＋ 親子ひろばひよこ育児講座「音を感じながら親子であそぼう」
-    ＋ すくすくひろば 年齢別あそびましょ 12月
-    ＋ 第3回 中原小学校建替え地域説明会
+    ＋ 西多世代交流センター「実践！家庭でできるおいしいカレーの作り方講座」
+    ＋ あそびとおしゃべりの会 12月
+    ＋ 親子ひろばひよこ育児講座「ふれあい親子体操」
+    ＋ 知ってわかって楽しく子育て「一歳半のキソチシキ」
     （なくなった行：5行）
 
 ### https://www.city.mitaka.lg.jp/c_service/095/095957.html
 - 記事235：三鷹市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 読書犬となかよくなろう「わん！だふる読書体験スペシャル」
-    ＋ 就園前の子ども向け「いちにちどうぶつむら」開催します
-    ＋ 保育園であそびましょ 【12月の予定】
-    ＋ 親子ひろばひよこ育児講座「音を感じながら親子であそぼう」
-    （なくなった行：5行）
+    ＋ はじめてのすくすくひろば見学会
+    ＋ 第3回 中原小学校建替え地域説明会
+    ＋ 保育園であそびましょ 【1月の予定】
+    ＋ すくすくひろば 年齢別あそびましょ 12月
+    ＋ 第4回 中原小学校建替え地域説明会
+    （なくなった行：6行）
 
 ### https://www.city.mitaka.lg.jp/c_service/095/095960.html
 - 記事235：三鷹市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 東部地区住民協議会・東多世代交流センター連携事業「クリスマスオーナメント作り」
-    ＋ すくすくひろば 4カ月までの赤ちゃんあつまれ（12月）
-    ＋ 保育園であそびましょ 【1月の予定】
-    ＋ 第4回 中原小学校建替え地域説明会
-    ＋ あそびとおしゃべりの会 12月
-    （なくなった行：6行）
+    ＋ 西多世代交流センター「実践！家庭でできるおいしいカレーの作り方講座」
+    ＋ 読書犬となかよくなろう「わん！だふる読書体験スペシャル」
+    ＋ 親子ひろばひよこ育児講座「音を感じながら親子であそぼう」
+    （なくなった行：4行）
 
-### https://www.city.miyazaki.miyazaki.jp/health/disabilities_welfare/other_services/331535.html
-- 記事469：医療的ケア児の家族会・親の会のさがし方
-- 記事132：宮崎市の短期入所・日中一時支援
+### https://www.city.mito.lg.jp/site/kosodate/23820.html
+- 記事178：水戸市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ （チラシ）医療的ケア児等コーディネーターについて
+    ＋ ・ すくすくガイドブック入力フォーム [Excelファイル／51KB]
+    （なくなった行：3行）
 
-### https://www.city.miyazaki.miyazaki.jp/search_departments/fukushi/10syogai/index.html
-- 施設：宮崎市 医療的ケア児在宅レスパイト事業（miyazaki-city-medical-home-respite）
-
-変わった行の例：
-    ＋ 医療的ケアが必要な子どもさんや家族等への取組について
-    （なくなった行：2行）
-
-### https://www.city.naha.okinawa.jp/fukusi/syougaifukushi/1003262/1003263/1003327.html
-- 施設：那覇市 移動支援・特別支援学校等通学支援（naha-city-mobility）
-- 施設：那覇市 居宅介護（ホームヘルプ）（okinawa-naha-home-care）
+### https://www.city.mito.lg.jp/soshiki/42/
+- 記事178：水戸市の短期入所・日中一時支援
 
 変わった行の例：
     （なくなった行：1行）
+
+### https://www.city.nagaoka.niigata.jp/fukushi/cate03/
+- 記事233：長岡市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 法人番号：7000020152021
+    （なくなった行：2行）
+
+### https://www.city.nagaoka.niigata.jp/fukushi/cate03/handbook.html
+- 記事233：長岡市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 法人番号：7000020152021
+    （なくなった行：2行）
+
+### https://www.city.nagaoka.niigata.jp/fukushi/cate03/sisetsu_itiran.html
+- 施設：長岡市 移動支援（個別支援型）（niigata-nagaoka-mobility）
+
+変わった行の例：
+    ＋ 法人番号：7000020152021
+    （なくなった行：2行）
+
+### https://www.city.nagaoka.niigata.jp/fukushi/cate03/soudan.html
+- 記事233：長岡市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 法人番号：7000020152021
+    （なくなった行：2行）
+
+### https://www.city.nagaoka.niigata.jp/fukushi/cate03/syougaisien.html
+- 施設：長岡市 移動支援（個別支援型）（niigata-nagaoka-mobility）
+- 施設：デイサービスセンターサンパルコなかのしま 日中一時支援（niigata-nagaoka-sanparuko-child-day）
+- 記事233：長岡市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 法人番号：7000020152021
+    （なくなった行：2行）
+
+### https://www.city.nagaoka.niigata.jp/fukushi/cate03/teate/omutsu.html
+- 記事233：長岡市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 法人番号：7000020152021
+    （なくなった行：2行）
+
+### https://www.city.nagaoka.niigata.jp/fukushi/cate03/teate/shougai_teate.html
+- 記事233：長岡市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 法人番号：7000020152021
+    （なくなった行：2行）
+
+### https://www.city.nagaoka.niigata.jp/kosodate/cate02/syogaiji-service.html
+- 記事233：長岡市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 法人番号：7000020152021
+    （なくなった行：2行）
+
+### https://www.city.nakama.lg.jp/soshiki/16/
+- 記事414：中間市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 地域福祉計画策定委員の募集
+    ＋ 「住まいのなんでも相談会」を開催します
 
 ### https://www.city.nankoku.lg.jp/life/life_search.php?hdnSKBN=B&hdnKeyword=%E5%8C%BB%E7%99%82%E3%83%BB%E5%81%A5%E5%BA%B7%E3%83%BB%E7%A6%8F%E7%A5%89%EF%BC%9A%E5%BF%83%E8%BA%AB%E3%81%AE%E9%9A%9C%E5%AE%B3&hdnJPN=%E6%97%A5%E6%9C%AC%E8%AA%9E
 - 記事463：南国市の短期入所・日中一時支援
 
 変わった行の例：
+    ＋ 災害時に自力で避難することが難しい方へ（避難行動要支援者登録制度のご案内）
+    ＋ 南国市精神障がい者ミニデイケアのご案内
+    ＋ 生活の困りごとについての相談は
+    ＋ 小児慢性特定疾病児童等自立支援事業【12月・1月 交流会・ピアサポート相談】のお知らせ
+
+### https://www.city.naruto.lg.jp/soshiki/kenkofukushibu/shakaifukushika/more.html
+- 記事214：鳴門市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 鳴門市合理的配慮の提供支援に係る補助金募集について
     （なくなった行：1行）
 
 ### https://www.city.nerima.tokyo.jp/hokenfukushi/shogai/kazokumoouen.html
 - 記事157：練馬区の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 緊急メンテナンスに伴う一部サービスの停止について（ 午前9時 時点）
-    ＋ 相続税の障害者控除
-    ＋ 携帯電話料金の割引
-    ＋ 鉄道運賃等の割引
-    （なくなった行：8行）
+    ＋ 緊急メンテナンスに伴う一部サービスの停止について（ 午後5時 時点）
+    （なくなった行：4行）
 
 ### https://www.city.nerima.tokyo.jp/hokenfukushi/shogai/nichijo/kaigo/zyuusyouresupaito.html
 - 記事157：練馬区の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 緊急メンテナンスに伴う一部サービスの停止について（ 午前9時 時点）
-    ＋ 大黒屋
-    ＋ 画像で見る児童館行事
-    （なくなった行：6行）
+    ＋ 緊急メンテナンスに伴う一部サービスの停止について（ 午後5時 時点）
+    （なくなった行：3行）
 
 ### https://www.city.nerima.tokyo.jp/hokenfukushi/shogai/nichijo/seikatsushien/idoushien.html
 - 記事157：練馬区の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 緊急メンテナンスに伴う一部サービスの停止について（ 午前9時 時点）
-    ＋ 地域生活支援事業費の請求様式について
-    ＋ 高齢・介護
-    ＋ 介護保険課
-    （なくなった行：5行）
+    ＋ 緊急メンテナンスに伴う一部サービスの停止について（ 午後5時 時点）
+    ＋ 通所支援事業（こども発達支援センター）
+    ＋ 高齢者筋力向上トレーニング事業
+    ＋ 生計困難者等に対する利用者負担額軽減対象確認証の申請
+    （なくなった行：3行）
 
 ### https://www.city.nerima.tokyo.jp/hokenfukushi/shogai/oshirase/syotokuseigenngaku.html
 - 記事66：特別児童扶養手当と障害児福祉手当の違い・もらえる条件
 
 変わった行の例：
-    ＋ 緊急メンテナンスに伴う一部サービスの停止について（ 午前9時 時点）
+    ＋ 緊急メンテナンスに伴う一部サービスの停止について（ 午後5時 時点）
     （なくなった行：2行）
 
 ### https://www.city.nerima.tokyo.jp/hokenfukushi/shogai/shisetsu/kodomohattatu/ikeazisoudannmadogut.html
 - 記事157：練馬区の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 緊急メンテナンスに伴う一部サービスの停止について（ 午前9時 時点）
-    ＋ 類似ページ
-    ＋ 高齢・介護のことで相談先に迷ったら・・・
-    ＋ 土支田デイサービスセンター
-    ＋ 豊玉デイサービスセンター
-    （なくなった行：1行）
+    ＋ 緊急メンテナンスに伴う一部サービスの停止について（ 午後5時 時点）
+    （なくなった行：5行）
 
 ### https://www.city.nerima.tokyo.jp/hokenfukushi/shogai/shisetsu/kodomohattatu/itiziazukari-nanairo.html
 - 施設：練馬区立こども発達支援センター（ひかり・なないろ）（tokyo-nerima-child-development-nanairo）
@@ -827,600 +1667,622 @@
 - 記事157：練馬区の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 緊急メンテナンスに伴う一部サービスの停止について（ 午前9時 時点）
-    （なくなった行：3行）
+    ＋ 緊急メンテナンスに伴う一部サービスの停止について（ 午後5時 時点）
+    （なくなった行：1行）
 
 ### https://www.city.nerima.tokyo.jp/hokenfukushi/shogai/shisetsu/kodomohattatu/kodomohattatu.html
 - 施設：練馬区立こども発達支援センター（ひかり・なないろ）（tokyo-nerima-child-development-nanairo）
 
 変わった行の例：
-    ＋ 緊急メンテナンスに伴う一部サービスの停止について（ 午前9時 時点）
+    ＋ 緊急メンテナンスに伴う一部サービスの停止について（ 午後5時 時点）
     （なくなった行：1行）
 
 ### https://www.city.nerima.tokyo.jp/hokenfukushi/shogai/shisetsu/kodomohattatu/tsusyo.html
 - 施設：練馬区立こども発達支援センター（ひかり・なないろ）（tokyo-nerima-child-development-nanairo）
 
 変わった行の例：
-    ＋ 緊急メンテナンスに伴う一部サービスの停止について（ 午前9時 時点）
-    ＋ 心身障害者福祉手当（区制度）
-    ＋ ケアプラン作成のための要介護・要支援認定関係資料の提供について
-    （なくなった行：2行）
+    ＋ 緊急メンテナンスに伴う一部サービスの停止について（ 午後5時 時点）
+    （なくなった行：3行）
 
 ### https://www.city.nerima.tokyo.jp/hokenfukushi/shogai/shogaoshortstay1.html
 - 施設：練馬光が丘病院 短期入所（医療的ケアが必要な重症心身障害児）（tokyo-nerima-hikarigaoka-medical-shortstay）
 - 記事157：練馬区の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 緊急メンテナンスに伴う一部サービスの停止について（ 午前9時 時点）
-    ＋ 文化交流ひろば
-    ＋ 鉄道運賃等の割引
-    （なくなった行：8行）
+    ＋ 緊急メンテナンスに伴う一部サービスの停止について（ 午後5時 時点）
+    ＋ チャレンジオフィス
+    ＋ 休職中の方の障害福祉サービスの利用について
+    （なくなった行：3行）
 
 ### https://www.city.nerima.tokyo.jp/hokenfukushi/shogai/teate/shinshin_fukushi.html
 - 記事157：練馬区の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 緊急メンテナンスに伴う一部サービスの停止について（ 午前9時 時点）
+    ＋ 緊急メンテナンスに伴う一部サービスの停止について（ 午後5時 時点）
     （なくなった行：1行）
+
+### https://www.city.niigata.lg.jp/iryo/shofuku/syogaiservice/shisetsuannai.html
+- 施設：新潟市 移動支援・日中一時支援（niigata-city-out-day）
+
+変わった行の例：
+    ＋ 相談支援事業所等 新規指定一覧
 
 ### https://www.city.nishitokyo.lg.jp/kenko_hukusi/syogaisyasien/shienho/idousiennintuite.html
 - 記事234：西東京市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ こちらもお探しですか
-    ＋ 投票所への移動に関する支援
+    ＋ 自立支援医療（育成医療）
+    （なくなった行：1行）
 
 ### https://www.city.nishitokyo.lg.jp/kenko_hukusi/syogaisyasien/shisetukinkyu.html
 - 記事234：西東京市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 福祉
-    ＋ 前立腺がん検診
+    ＋ 健康
+    ＋ 胃がん検診（胃内視鏡検査）
     （なくなった行：2行）
 
 ### https://www.city.nishitokyo.lg.jp/kenko_hukusi/syogaisyasien/sodan/sodanmadoguchi.html
 - 記事234：西東京市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 西東京市における不登校児童・生徒の相談支援
+    ＋ 地域共生課
     （なくなった行：1行）
 
 ### https://www.city.nishitokyo.lg.jp/kenko_hukusi/syogaisyasien/teate_nenkin/shogaijiteate.html
 - 記事234：西東京市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 福祉
-    ＋ 前立腺がん検診
-    ＋ 配偶者控除及び配偶者特別控除の見直し
+    ＋ 健康
+    ＋ 胃がん検診（胃内視鏡検査）
     （なくなった行：3行）
 
 ### https://www.city.nishitokyo.lg.jp/kenko_hukusi/syogaisyasien/teate_nenkin/sinsyoteate.html
 - 記事234：西東京市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 福祉
-    ＋ 前立腺がん検診
-    ＋ 配偶者控除及び配偶者特別控除の見直し
+    ＋ 健康
+    ＋ 胃がん検診（胃内視鏡検査）
+    ＋ 児童育成手当の所得制限限度額の引上げについて（ 分から）
     （なくなった行：3行）
 
 ### https://www.city.nishitokyo.lg.jp/kosodate/teate_zyosei/jidouikuseisyougai.html
 - 記事234：西東京市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 卒乳について
-    ＋ 幼児教育・保育
-    （なくなった行：2行）
-
-### https://www.city.noshiro.lg.jp/kurashi/fukushi/shogai/service/27391
-- 施設：能代地域生活支援センター 児童発達支援・放課後等デイサービス（akita-noshiro-regional-life-support-child-therapy）
-
-変わった行の例：
-    ＋ 能代市字下関31-2
-    ＋ 能代市字下関31-2
-    ＋ 男4
+    ＋ 子育て・教育のよくある質問
+    ＋ 市立小・中学校での教育実習の申請について
+    ＋ 1歳頃の食事・栄養について
     （なくなった行：3行）
 
-### https://www.city.noshiro.lg.jp/kurashi/fukushi/shogai/service/27605
-- 施設：能代地域生活支援センター 児童発達支援・放課後等デイサービス（akita-noshiro-regional-life-support-child-therapy）
+### https://www.city.nobeoka.miyazaki.jp/soshiki/31/2442.html
+- 施設：延岡市 日中一時支援（miyazaki-nobeoka-day-support）
+- 施設：延岡市 移動支援（miyazaki-nobeoka-mobility）
+- 記事333：延岡市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ グループホームぴあはうす
-    ＋ 能代市字下関31-2
-    ＋ 能代市字下関31-2
-    （なくなった行：1行）
+    ＋ 申請書（新規・更新・追加） [PDFファイル／200KB]
+    ＋ 申請書（支給量変更） [PDFファイル／203KB]
+    ＋ 世帯状況・収入等申告書 [PDFファイル／89KB]
+    ＋ 申請書（新規・更新・追加） [PDFファイル／130KB]
+    ＋ 申請書（支給量変更） [PDFファイル／130KB]
+    ＋ 世帯状況・収入等申告書 [PDFファイル／83KB]
+    ＋ 申請にあたり、お子様の状況に関する質問項目等が記載した「勘案事項整理票」が必要になります。該当する項目に○や記載をご記入の上、申請書に添えてご提出ください。該当がない場合や不明な点は空欄でかまいません。
+    ＋ 勘案事項整理票（児童発達支援） [PDFファイル／304KB]
+    （なくなった行：12行）
 
-### https://www.city.odawara.kanagawa.jp/field/edu-ch/kosodate/nursery/nursery/process/p38382.html
+### https://www.city.odawara.kanagawa.jp/field/welfare/handic-s/madoguchi/p32326.html
 - 記事228：小田原市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 度「市民体操指導員養成講座」開催します
-    ＋ 小田原市自然環境魅力体感モニターツアーを開催します【 】
-    ＋ 【図書館総合歴史講座】石井富之助と文学者ゆかりの地をたどる
-    ＋ 小田原・港の朝市
-    ＋ 松永記念館 五感で味わう“うまみ茶”体験のお知らせ
-    （なくなった行：5行）
+    ＋ 小田原市立総合医療センター（電話０４６５－３４－３１７５）
+    ＋ ぶどうの会紹介ページ （新しいウインドウで開きます）
+    （なくなった行：2行）
 
-### https://www.city.odawara.kanagawa.jp/field/welfare/handic-s/other_support/p33374.html
+### https://www.city.odawara.kanagawa.jp/msec/42/
 - 記事228：小田原市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 小田原市知的障害者サークル活動
+    ＋ 医療的ケア児の支援
     （なくなった行：1行）
 
-### https://www.city.odawara.kanagawa.jp/field/welfare/handic-s/pension/sijiteatetoha.html
-- 記事228：小田原市の短期入所・日中一時支援
+### https://www.city.okegawa.lg.jp/kenko_fukushi/shogaifukushi/index.html
+- 記事505：桶川市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 神奈川県在宅重度障害者等手当
     （なくなった行：1行）
 
-### https://www.city.otaru.lg.jp/docs/2020111200449/
-- 施設：済生会小樽病院みどりの里 短期入所（hokkaido-otaru-midori-shortstay）
-- 記事310：小樽市の短期入所・日中一時支援
+### https://www.city.okegawa.lg.jp/kenko_fukushi/shogaifukushi/service/index.html
+- 記事505：桶川市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 銭函1丁目32番2号
-    ＋ 重度訪問看護事業所Mix-nattsu小樽事業所
-    ＋ 桜2丁目16番2号クワハウス103号
-    ＋ そばに
-    ＋ 銭函1丁目33番7号ライブヒルズ105号室
-    ＋ 花園4丁目2番14号
-    ＋ 桂岡町2番地くらしさ桂岡510号室
-    ＋ 重度訪問介護事業所Mix-nattsu小樽事業所
-    （なくなった行：7行）
+    （なくなった行：1行）
+
+### https://www.city.omihachiman.lg.jp/mokutekibetu/kousyuokai/shogai/30627.html
+- 施設：近江八幡市社会福祉協議会 居宅介護事業所（shiga-omihachiman-shakyo-home-care）
+
+変わった行の例：
+    ＋ 障害福祉施設一覧
+    ＋ 市内の障がい福祉事業所リスト( 現在)
+
+### https://www.city.omihachiman.lg.jp/riyoushabetu/koureisha/shogai/1/13433.html
+- 施設：近江八幡市 移動支援・日中一時支援（shiga-omihachiman-out-day）
+
+変わった行の例：
+    ＋ 障害福祉施設一覧
+    ＋ 市内の障がい福祉事業所リスト( 現在)
+
+### https://www.city.ota.gunma.jp/page/3107.html
+- 記事241：太田市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ また、太田市障がい者虐待防止センターを設置しています。障がい者虐待に関する相談・通報を受け付けています。
+    ＋ 月曜日から金曜日：午前9時00分～午後4時30分
+    ＋ 障がい者虐待防止センター
+    ＋ 電話番号：0276-57-8210
+    ＋ ※休日・夜間連絡先 0276-47-1111
+    ＋ ※生命の危険があるときは、まず警察・消防へ連絡してください。
+    （なくなった行：1行）
 
 ### https://www.city.otsu.lg.jp/soshiki/020/1408/index.html
 - 記事170：大津市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 聴覚障害者向けの施策（手話・手話サービス等）
+    ＋ 障害児通所支援の給付決定に係る調査票について
     （なくなった行：1行）
-
-### https://www.city.owariasahi.lg.jp/site/syougai-fukusi/1711.html
-- 施設：尾張旭市 お子様の家・お泊まり・外出・日中支援（aichi-owariasahi-child-home-stay-out-day）
-
-変わった行の例：
-    ＋ Post ＜外部リンク＞
-    （なくなった行：1行）
-
-### https://www.city.owariasahi.lg.jp/site/syougai-fukusi/1721.html
-- 施設：尾張旭市 お子様の家・お泊まり・外出・日中支援（aichi-owariasahi-child-home-stay-out-day）
-
-変わった行の例：
-    ＋ Post ＜外部リンク＞
-    （なくなった行：1行）
-
-### https://www.city.ryugasaki.ibaraki.jp/fukushi/syogaisya-hukusi/sa-bisu/2013080603335.html
-- 施設：児童発達支援・放課後デイサービス あすなろ（龍ケ崎）（ibaraki-ryugasaki-asunaro-medical-child-therapy）
-- 記事490：龍ケ崎市の短期入所・日中一時支援
-
-変わった行の例：
-    （なくなった行：1行）
-
-### https://www.city.ryugasaki.ibaraki.jp/fukushi/syogaisya-hukusi/sa-bisu/2015012800041.html
-- 施設：あすか（居宅介護・行動援護・同行援護・移動支援）（ibaraki-ryugasaki-asuka-child-home-out）
-- 記事490：龍ケ崎市の短期入所・日中一時支援
-
-変わった行の例：
-    （なくなった行：2行）
 
 ### https://www.city.ryugasaki.ibaraki.jp/fukushi/syogaisya-hukusi/soudanmadoguchi/2015021000128.html
 - 記事490：龍ケ崎市の短期入所・日中一時支援
 
 変わった行の例：
-    （なくなった行：2行）
+    ＋ 療育手帳を取得するには、どうしたらよいのですか？
+    ＋ 身体障害者手帳を取得するには、どうしたらよいのですか？
 
 ### https://www.city.ryugasaki.ibaraki.jp/fukushi/syogaisya-hukusi/teate/2013080603434.html
 - 記事490：龍ケ崎市の短期入所・日中一時支援
 
 変わった行の例：
-    （なくなった行：2行）
-
-### https://www.city.sabae.fukui.jp/kenko_fukushi/shogaishafukushi/shogaisha_shienseido/idoshienjigyo.html
-- 施設：鯖江市 移動支援事業（fukui-sabae-mobility）
-
-変わった行の例：
-    （なくなった行：2行）
-
-### https://www.city.sakado.lg.jp/soshiki/34/
-- 記事454：坂戸市の短期入所・日中一時支援
-
-変わった行の例：
-    （なくなった行：1行）
+    ＋ 著作権・リンク・免責事項
+    ＋ 高額障害福祉サービス等給付費（サービス利用料の払い戻し）のご案内
 
 ### https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/hosougu/shikyuu/70793220240712111022689.html
 - 記事91：補装具で子どもの車いす・バギーを作るには？費用と流れ
 
 変わった行の例：
-    ＋ 児童福祉施設
-    ＋ 日中一時支援事業（日帰りショートステイ）
-    ＋ その他 介護・介助
-    ＋ 堺市における日中一時支援事業について
-    ＋ 重症心身障害者（児）支援センター
-    （なくなった行：5行）
+    ＋ 個人情報の保護（プライバシーポリシー）
+    ＋ 国保の保険料全般に関する質問
+    （なくなった行：2行）
 
 ### https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/jigyousya/chiikiseikatsu/ichijishien.html
 - 記事106：堺市の短期入所・日中一時支援
 - 記事133：障害児の冬休み・年末年始のあずけ先とじゅんび
 
 変わった行の例：
-    ＋ 重症心身障害者（児）支援センター
-    ＋ 堺市における移動支援事業について
-    ＋ 「堺市障害者日中一時支援費給付要綱」を全部改正し、 から「堺市障害者日中一時支援事業実施要綱」を施行します。
-    ＋ 児童福祉施設
-    （なくなった行：2行）
+    ＋ 行動範囲の拡大
+    ＋ 日中一時支援事業（日帰りショートステイ）
+    ＋ 緊急時の受け入れ（地域生活支援拠点等の機能を担う短期入所事業所）
+    ＋ 移動支援事業
+    ＋ 重度障害者等就業支援事業
+    （なくなった行：5行）
 
 ### https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/shiori/shiori/childfukushishisetsu.html
 - 施設：医療福祉センター すくよか（医療型短期入所）（osaka-tondabayashi-sukuyoka-medical-shortstay）
 
 変わった行の例：
-    ＋ 日中一時支援事業（日帰りショートステイ）
-    ＋ その他 介護・介助
-    ＋ 緊急時の受け入れ（地域生活支援拠点等の機能を担う短期入所事業所）
-    ＋ 移動支援事業
-    ＋ 重症心身障害者（児）支援センター
-    （なくなった行：5行）
+    ＋ 自己評価シート一覧（中区）
+    ＋ 堺市ホームページのご利用案内
+    ＋ 오사메즈카 고분
+    （なくなった行：3行）
 
 ### https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/shiori/shiori/nicchuuichiji.html
 - 施設：堺市 お子様の日中一時支援（日帰りショートステイ）（osaka-sakai-child-day-support）
 
 変わった行の例：
-    ＋ このページも読まれています
-    ＋ その他 介護・介助
-    ＋ 緊急時の受け入れ（地域生活支援拠点等の機能を担う短期入所事業所）
-    ＋ 移動支援事業
-    ＋ 重症心身障害者（児）支援センター
-    ＋ 小児慢性特定疾病児童日常生活用具給付事業
+    ＋ 個人情報の保護（プライバシーポリシー）
+    （なくなった行：1行）
 
 ### https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/shiori/shiori/shougaijinyuuyoku.html
 - 施設：堺市 重症障害者医療的ケア支援事業（看護師の派遣）（osaka-sakai-medical-care-nurse-home-respite）
 
 変わった行の例：
-    ＋ 移動支援事業
-    ＋ 堺市展
-    ＋ 重症心身障害者（児）支援センター
-    ＋ 小児慢性特定疾病児童日常生活用具給付事業
-    （なくなった行：5行）
+    ＋ マイナンバーの記入が必要な手続きについて（子どもにかかわる手続きのみ）
+    （なくなった行：1行）
 
 ### https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/shiori/shiori/verdesaaki.html
 - 施設：重症心身障害者（児）支援センター ベルデさかい（osaka-sakai-verde-shortstay）
 - 記事395：羽曳野市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ マイナンバーの記入が必要な手続きについて（子どもにかかわる手続きのみ）
-    ＋ 医療的ケア児等コーディネーター所属施設一覧
-    ＋ 小児慢性特定疾病児童日常生活用具給付事業
-    ＋ 市営住宅（協和町・大仙西町住宅を除く）
-    ＋ 大仙公園日本庭園（だいせんこうえんにほんていえん）
-    （なくなった行：5行）
+    ＋ 自己評価シート一覧（中区）
+    ＋ その他
+    ＋ 緊急時の受け入れ（地域生活支援拠点等の機能を担う短期入所事業所）
+    ＋ 子育て・教育
+    （なくなった行：4行）
 
 ### https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/sougou_shienhou/etc/kinkyu_ukeire.html
 - 記事106：堺市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 移動支援事業
-    ＋ 自己評価シート一覧（北区）
-    ＋ 就労移行支援事業所の紹介
-    ＋ 小児慢性特定疾病児童日常生活用具給付事業
-    ＋ 医療的ケア児等コーディネーター所属施設一覧
-    （なくなった行：5行）
+    ＋ 市政・ホームページへのご意見・ご提案
+    ＋ 健康・福祉
+    ＋ その他 介護・介助
+    （なくなった行：3行）
 
 ### https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/sougou_shienhou/shien_jigyou/idousienzigyo.html
 - 記事106：堺市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 自己評価シート一覧（北区）
-    ＋ 自己評価シート一覧（中区）
-    ＋ 戸籍謄本・抄本、住民票などの請求
-    ＋ 堺市こども相談所療育手帳判定要領
-    （なくなった行：4行）
+    ＋ 市政・ホームページへのご意見・ご提案
+    ＋ 地域生活支援事業の請求事務
+    ＋ 健康・福祉
+    ＋ 感染症発生情報 [1類・2類・3類・4類・5類・指定（全数把握分）感染症発生情報]
+    ＋ マイナンバーの記入が必要な手続きについて（子どもにかかわる手続きのみ）
+    （なくなった行：5行）
 
 ### https://www.city.sakai.lg.jp/kenko/kenko/nanbyonado/syouni/nichijyouseikatsuyougu.html
 - 記事470：日常生活用具とは？障害のあるお子様のための給付
 - 記事472：重症心身障害のお子様のおふろ
 
 変わった行の例：
-    ＋ 堺市障害者日中一時支援事業実施要綱
-    ＋ 鶏の生食によるカンピロバクター食中毒に注意しましょう
-    ＋ マイナンバーの記入が必要な手続きについて（子どもにかかわる手続きのみ）
-    ＋ 医療的ケア児等コーディネーター所属施設一覧
-    ＋ 自己評価シート一覧（中区）
-    （なくなった行：1行）
+    ＋ 自己評価シート一覧（北区）
+    ＋ 市政・ホームページへのご意見・ご提案
+    （なくなった行：2行）
 
 ### https://www.city.sakai.lg.jp/kosodate/hughug/kosodatekankyo/sonota/sonota_tatuzuki/kosodateshien-mynumber.html
 - 施設：堺市 お子様の日中一時支援（日帰りショートステイ）（osaka-sakai-child-day-support）
 
 変わった行の例：
-    ＋ このページも読まれています
-    ＋ 医療的ケア児等コーディネーター所属施設一覧
-    ＋ 堺市重症障害者医療的ケア支援事業実施要綱
-    ＋ 事業者募集
-    ＋ 子育て支援課（こどもとの関わり、健康・成長・発達などに関する子育て相談等）
-    ＋ 自己評価シート一覧（北区）
+    ＋ 堺市障害者日中一時支援事業実施要綱
+    ＋ 堺市ホームページのご利用案内
+    ＋ 堺市立南こどもリハビリテーションセンター
+    （なくなった行：3行）
 
 ### https://www.city.sakai.lg.jp/kosodate/hughug/shogai/care_shien/72352020231019155018822.html
 - 記事106：堺市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 医療的ケア児等コーディネーター養成研修
-    ＋ 堺市重症障害者医療的ケア支援事業実施要綱
-    ＋ 計画相談支援・障害児相談支援
-    ＋ 堺市医療的ケア児等支援連絡会議
-    ＋ 自己評価シート一覧（中区）
-    （なくなった行：5行）
+    ＋ 市政・ホームページへのご意見・ご提案
+    ＋ 堺市障害者日中一時支援事業実施要綱
+    ＋ 自己評価シート一覧（北区）
+    ＋ 健康・福祉
+    （なくなった行：4行）
 
 ### https://www.city.sakai.lg.jp/kosodate/hughug/shogai/jigyoshashitei/jikohyoukakitaku.html
 - 施設：重心型 児童発達支援・放課後等デイサービス グリーンハウス（osaka-sakai-green-house-pimd-therapy）
 - 施設：放課後等デイサービス ぐらんぱ 百舌鳥陵南（osaka-sakai-granpa-mozuryounan-medical-therapy）
 
 変わった行の例：
-    ＋ このページも読まれています
-    ＋ 自己評価シート一覧（中区）
-    ＋ 天神公園防災フェスタ2026
-    ＋ 自己評価シート一覧（美原区）
-    ＋ 過誤申立処理について
-    ＋ こども性暴力防止法の施行について
+    ＋ 堺市障害者日中一時支援事業実施要綱
+    ＋ 市政・ホームページへのご意見・ご提案
+    ＋ 堺市ホームページのご利用案内
+    ＋ その他 介護・介助
+    （なくなった行：4行）
 
 ### https://www.city.sakai.lg.jp/kosodate/hughug/shogai/jigyoshashitei/jikohyoukanakaku.html
 - 施設：児童発達支援・放課後等デイサービス すまいる（osaka-sakai-smile-pimd-medical-therapy）
 
 変わった行の例：
-    ＋ このページも読まれています
-    ＋ 自己評価シート一覧（東区）
-    ＋ 自己評価シート一覧（北区）
-    ＋ 自己評価シート一覧（南区）
-    ＋ 自己評価シート一覧（西区）
-    ＋ 自己評価シート一覧（堺区）
+    ＋ 事前協議について
+    ＋ 市の組織・問合せ
+    ＋ 「障害者総合支援法に基づく自立支援給付」による 児童補装具の所得制限撤廃について
+    ＋ 過誤申立処理について
+    （なくなった行：4行）
 
 ### https://www.city.sakai.lg.jp/shisei/sonota/jyorei/youkou/kousei/110850-11-1.html
 - 施設：堺市 お子様の日中一時支援（日帰りショートステイ）（osaka-sakai-child-day-support）
 - 記事106：堺市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 堺市重症障害者医療的ケア支援事業実施要綱
+    ＋ 市政・ホームページへのご意見・ご提案
+    ＋ リンク・著作権等について
+    ＋ 堺市ホームページのご利用案内
+    ＋ 堺市こども食堂開設支援補助金
+    ＋ 城山公園（しろやまこうえん）
     （なくなった行：1行）
+
+### https://www.city.sakai.lg.jp/shisei/sonota/jyorei/youkou/kousei/11830-9-1.html
+- 施設：堺市 重症障害者医療的ケア支援事業（看護師の派遣）（osaka-sakai-medical-care-nurse-home-respite）
+- 記事106：堺市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ このページも読まれています
+    ＋ サイトマップ
+    ＋ やさしいにほんご
+    ＋ 市政・ホームページへのご意見・ご提案
+    ＋ リンク・著作権等について
+    ＋ 個人情報の保護（プライバシーポリシー）
 
 ### https://www.city.sakata.lg.jp/kenko/syogaifukushi/chiikishienjigyou.html
 - 施設：酒田市 障がい児ほっとふくし券（yamagata-sakata-child-hot-welfare-coupon）
 - 記事324：酒田市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 目が不自由なのですが、広報紙の内容を知る方法はありますか？
-    （なくなった行：1行）
+    ＋ 小児慢性特定疾病児童等に対する日常生活用具の給付
+    ＋ 身体障害者手帳の申請はどうすればいいですか？
+    （なくなった行：2行）
 
 ### https://www.city.sakata.lg.jp/kenko/syogaifukushi/hohoeminomachi.html
 - 記事324：酒田市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 目が不自由なのですが、広報紙の内容を知る方法はありますか？
-    （なくなった行：1行）
+    ＋ 小児慢性特定疾病児童等に対する日常生活用具の給付
+    ＋ 身体障害者手帳の申請はどうすればいいですか？
+    （なくなった行：2行）
 
 ### https://www.city.sakata.lg.jp/kenko/syogaifukushi/syougaifukusiservice.html
 - 記事324：酒田市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 目が不自由なのですが、広報紙の内容を知る方法はありますか？
-    （なくなった行：1行）
+    ＋ 小児慢性特定疾病児童等に対する日常生活用具の給付
+    ＋ 身体障害者手帳の申請はどうすればいいですか？
+    （なくなった行：2行）
 
 ### https://www.city.sakata.lg.jp/kenko/syogaifukushi/syougaijihottofukush.html
 - 施設：酒田市 障がい児ほっとふくし券（yamagata-sakata-child-hot-welfare-coupon）
 - 記事324：酒田市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 目が不自由なのですが、広報紙の内容を知る方法はありますか？
+    ＋ 小児慢性特定疾病児童等に対する日常生活用具の給付
+    ＋ 身体障害者手帳の申請はどうすればいいですか？
+    （なくなった行：2行）
+
+### https://www.city.sanjo.niigata.jp/kosodate_kyoiku/kosodate_site/mokuteki/shougaijishien/20090.html
+- 記事543：三条市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ ※生成AIによる音声作成のため、読み間違いなどは御容赦ください。
+
+### https://www.city.sanjo.niigata.jp/soshiki/sanjoukyouiku/kyoikuiinkaijimukyoku/kosodateshienka/shien/20090.html
+- 施設：なでしこ青空支援センター 医療的ケア児日中一時支援（niigata-sanjo-nadeshiko-medical-day）
+
+変わった行の例：
+    ＋ ※生成AIによる音声作成のため、読み間違いなどは御容赦ください。
+
+### https://www.city.shiogama.miyagi.jp/soshiki/10/2221.html
+- 記事541：塩竈市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 移動支援事業 - 「海と社のまち」塩竈市公式ホームページ
+    ＋ Post ＜外部リンク＞
+    （なくなった行：2行）
+
+### https://www.city.shiogama.miyagi.jp/soshiki/10/3220.html
+- 記事541：塩竈市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 障害福祉サービス（障害児通所支援を含む） - 「海と社のまち」塩竈市公式ホームページ
+    ＋ Post ＜外部リンク＞
+    （なくなった行：2行）
+
+### https://www.city.shiogama.miyagi.jp/soshiki/10/38786.html
+- 記事541：塩竈市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 日中一時支援事業 - 「海と社のまち」塩竈市公式ホームページ
+    ＋ 障がい者の支援 >
+    ＋ Post ＜外部リンク＞
+    （なくなった行：3行）
+
+### https://www.city.shiogama.miyagi.jp/soshiki/10/44081.html
+- 記事541：塩竈市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 度 塩竈市障害者福祉タクシー利用券・自動車等燃料助成券の交付について - 「海と社のまち」塩竈市公式ホームページ
+    ＋ Post ＜外部リンク＞
+    （なくなった行：2行）
+
+### https://www.city.suginami.tokyo.jp/normalife/oshirase/1091726.html
+- 記事68：受給者証の日数を増やしたいとき・支給量の見直し方
+
+変わった行の例：
     （なくなった行：1行）
 
-### https://www.city.shinjuku.lg.jp/soshiki/kodomos01_001012.html
-- 記事193：新宿区の短期入所・日中一時支援
+### https://www.city.suginami.tokyo.jp/s036/22549.html
+- 記事161：杉並区の短期入所・日中一時支援
 
 変わった行の例：
-    （なくなった行：7行）
+    （なくなった行：1行）
 
-### https://www.city.soka.saitama.jp/cont/s1503/020/010/030/PAGE000000000000081450.html
-- 記事223：草加市の短期入所・日中一時支援
-
-変わった行の例：
-    ＋ 1級の両上肢及び両下肢機能の障がいで、身体障害者手帳の交付を受けている方
-    ＋ 難病患者等の方で、身体機能の障がいが上記1～3と同程度の方
-    ＋ 注1自立支援給付（行動援護等）、介護保険による保険給付等で、この事業に相当するサービスを受けている人は、利用できません。
-    ＋ 2上記のいずれかに該当し、特別支援学校等に就学する児童・生徒のうち、通学が困難と認められる場合、通学時に利用ができます。
-    （なくなった行：5行）
-
-### https://www.city.takamatsu.kagawa.jp/kurashi/kenkou/shogai_shien/shogai_fukushi/shurui.html
-- 施設：高松市 移動支援・日中一時支援（kagawa-takamatsu-out-day）
+### https://www.city.suginami.tokyo.jp/s036/8109.html
+- 記事161：杉並区の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 身体障害者福祉センター（身）
     （なくなった行：1行）
 
 ### https://www.city.takamatsu.kagawa.jp/kurashi/kenkou/shogai_shien/todokede/guru-pusien.html
 - 施設：高松市 移動支援・日中一時支援（kagawa-takamatsu-out-day）
 
 変わった行の例：
-    ＋ 展示一覧（ 度）
+    ＋ 障害福祉サービス等（身・知・精・難）
+    ＋ 児童福祉施設等に設置している遊具の安全確保について
+    ＋ 指名停止関係
+    （なくなった行：1行）
+
+### https://www.city.tochigi.lg.jp/site/kosodatekyouiku/1034.html
+- 記事245：栃木市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 市役所窓口受付時間：平日（月曜日から金曜日）午前9時00分から午後4時30分まで
+    （なくなった行：1行）
+
+### https://www.city.tochigi.lg.jp/site/kosodatekyouiku/1078.html
+- 記事245：栃木市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 市役所窓口受付時間：平日（月曜日から金曜日）午前9時00分から午後4時30分まで
+    （なくなった行：1行）
+
+### https://www.city.tochigi.lg.jp/site/kosodatekyouiku/18182.html
+- 記事245：栃木市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 市役所窓口受付時間：平日（月曜日から金曜日）午前9時00分から午後4時30分まで
+    （なくなった行：1行）
+
+### https://www.city.tochigi.lg.jp/site/kosodatekyouiku/8321.html
+- 施設：栃木市 子育て短期支援（ショートステイ）（tochigi-city-childcare-shortstay）
+
+変わった行の例：
+    ＋ 市役所窓口受付時間：平日（月曜日から金曜日）午前9時00分から午後4時30分まで
+    （なくなった行：1行）
+
+### https://www.city.tochigi.lg.jp/soshiki/26/1077.html
+- 記事245：栃木市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 市役所窓口受付時間：平日（月曜日から金曜日）午前9時00分から午後4時30分まで
+    （なくなった行：1行）
+
+### https://www.city.tochigi.lg.jp/soshiki/26/1516.html
+- 記事245：栃木市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 市役所窓口受付時間：平日（月曜日から金曜日）午前9時00分から午後4時30分まで
+    （なくなった行：1行）
+
+### https://www.city.tochigi.lg.jp/soshiki/26/1664.html
+- 記事245：栃木市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 市役所窓口受付時間：平日（月曜日から金曜日）午前9時00分から午後4時30分まで
+    （なくなった行：1行）
+
+### https://www.city.tochigi.lg.jp/soshiki/26/21.html
+- 記事245：栃木市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 市役所窓口受付時間：平日（月曜日から金曜日）午前9時00分から午後4時30分まで
+    （なくなった行：1行）
 
 ### https://www.city.tokushima.tokushima.jp/kenko_fukushi/shogai_fukushi/kyuufu/fukushi_teate.html
 - 記事196：徳島市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 眉山未来プロジェクト
-    （なくなった行：3行）
+    ＋ 離乳食講習会・歯みがき教室
+    ＋ 赤ちゃん・子ども栄養相談
 
-### https://www.city.tokushima.tokushima.jp/kenko_fukushi/shogai_fukushi/kyuufu/nichijo_engo.html
+### https://www.city.tokushima.tokushima.jp/smph/kenko_fukushi/shogai_fukushi/todokede/soudan/madoguchi.html
 - 記事196：徳島市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 眉山未来プロジェクト
-    （なくなった行：1行）
-
-### https://www.city.tokushima.tokushima.jp/kenko_fukushi/shogai_fukushi/shien/idou_ichiran.html
-- 施設：徳島市 移動支援事業（個別支援型）（tokushima-city-mobility-support）
-
-変わった行の例：
-    ＋ 眉山未来プロジェクト
-    （なくなった行：1行）
-
-### https://www.city.tokushima.tokushima.jp/kenko_fukushi/shogai_fukushi/shien/idou_shien.html
-- 施設：徳島市 移動支援事業（個別支援型）（tokushima-city-mobility-support）
-
-変わった行の例：
-    ＋ 眉山未来プロジェクト
-    （なくなった行：1行）
-
-### https://www.city.tokushima.tokushima.jp/kenko_fukushi/shogai_fukushi/shien/minaoshi.html
-- 施設：徳島赤十字ひのみね医療療育センター（tokushima-hinomine）
-
-変わった行の例：
-    ＋ 眉山未来プロジェクト
-    （なくなった行：1行）
-
-### https://www.city.tokushima.tokushima.jp/kenko_fukushi/shogai_fukushi/shien/service_futan.html
-- 施設：徳島市 居宅介護（ホームヘルプ）（tokushima-city-home-care）
-
-変わった行の例：
-    ＋ 眉山未来プロジェクト
-    （なくなった行：1行）
-
-### https://www.city.tokushima.tokushima.jp/kenko_fukushi/shogai_fukushi/shien/service_shien.html
-- 施設：徳島市 居宅介護（ホームヘルプ）（tokushima-city-home-care）
-
-変わった行の例：
-    ＋ 眉山未来プロジェクト
-    （なくなった行：1行）
+    ＋ 注 成年後見制度については、こちらをご覧ください。
 
 ### https://www.city.tokyo-nakano.lg.jp/kenko_hukushi/syogai/tecyo-teate-nenkin/syogaisyafukushi2.html
 - 記事191：中野区の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 住民税がかからない場合
     （なくなった行：2行）
 
 ### https://www.city.tokyo-nakano.lg.jp/kosodate/kosodatesite_ohirune/mokuteki/syogai/icare/nakanoissyomiline.html
 - 記事191：中野区の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 子ども・若者支援センター
-    ＋ 土曜日、日曜日、祝日でも育児について相談できるところはありませんか。
-    ＋ 【 ～相談窓口移行のお知らせ】ヤングケアラーコーディネーター
-    （なくなった行：3行）
-
-### https://www.city.tokyo-nakano.lg.jp/kosodate/kosodatesite_ohirune/mokuteki/syogai/index.html
-- 記事191：中野区の短期入所・日中一時支援
-
-変わった行の例：
-    （なくなった行：5行）
+    ＋ 医療的ケア児SNS相談「なかのいっしょmiline（みらいん）」を開設
+    ＋ こころといのちの相談窓口
+    ＋ 男性のための悩み相談
+    ＋ 女性相談
+    （なくなった行：4行）
 
 ### https://www.city.tokyo-nakano.lg.jp/kosodate/kosodatesite_ohirune/mokuteki/syogai/shien/ichijihogo.html
 - 記事191：中野区の短期入所・日中一時支援
 
 変わった行の例：
-    （なくなった行：5行）
+    ＋ 類似ページ
+    ＋ 区立障害児通所支援施設の放課後等デイサービスの利用希望相談を開始しました
+    ＋ 中野区子ども発達センターたんぽぽ
+    ＋ キッズ・プラザ谷戸（谷戸小学校内）
+    ＋ キッズ・プラザみなみの（みなみの小学校内）
 
 ### https://www.city.tokyo-nakano.lg.jp/kosodate/kosodatesite_ohirune/mokuteki/teate/teate/jidoikusei.html
 - 記事191：中野区の短期入所・日中一時支援
 
 変わった行の例：
-    （なくなった行：2行）
+    ＋ 父または母の事実婚（異性と同居等）が認められるとき（父または母の障害による受給者を除く）
+    （なくなった行：1行）
 
-### https://www.city.tsuruga.lg.jp/page/2519.html
-- 施設：敦賀市立子ども発達支援センター パラレル（fukui-tsuruga-parallel-child-therapy-day）
+### https://www.city.toyota.aichi.jp/kurashi/fukushi/shougaisha/1030040/1003248.html
+- 記事127：豊田市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 窓口受付時間：9時から16時45分まで
-    ＋ 電話受付時間：8時30分から17時15分まで
-    ＋ 閉庁日：土曜日、日曜日、祝日（振替休日等を含む）、年末年始（ から翌年 まで）
-    ＋ 敦賀市の人口・世帯数
-    ＋ 本サイトに掲載している画像およびイラストの一部は、生成AIを活用して作成しています。
-    ＋ 「QRコード」は株式会社デンソーウェーブの登録商標です。
-    （なくなった行：7行）
+    ＋ 窓口電話受付時間：午前9時～午後4時
+    ＋ 受付時間変更について
 
-### https://www.city.uozu.toyama.jp/hp/svSecHP.aspx?seccd=A020201
+### https://www.city.toyota.aichi.jp/kurashi/fukushi/shougaisha/1030041/1003268.html
+- 記事127：豊田市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 窓口電話受付時間：午前9時～午後4時
+    ＋ 受付時間変更について
+
+### https://www.city.tsuruoka.lg.jp/kenko/shogaifukushi/fukushi0120260319.html
+- 施設：鶴岡市 医療的ケア児（者）看護師派遣事業（yamagata-tsuruoka-medical-care-nurse-dispatch-home-out）
+
+変わった行の例：
+    （なくなった行：1行）
+
+### https://www.city.uozu.toyama.jp/attach/EDIT/078/078996.pdf
+- 施設：魚津市 お子様の通所支援・利用者負担と食費の助成（toyama-uozu-child-therapy-fee-support）
 - 施設：魚津市 移動支援（車両移送型・魚津市社会福祉協議会）（toyama-uozu-shakyo-child-vehicle-mobility）
 
 変わった行の例：
-    ＋ 「第５次魚津市地域福祉計画（素案）について、 市民の皆様からのご意見を募集します。
+    ＋ BINARY:e2563ac585f91f87584bb41fae821510d316285726c86906648285e7d3f0fbb4
+    （なくなった行：611行）
 
 ### https://www.city.uwajima.ehime.jp/soshiki/18/
 - 施設：宇和島市 お子様の移動支援・日中一時支援（ehime-uwajima-child-out-day-support）
 
 変わった行の例：
-    ＋ 閲覧補助
-    ＋ メニュー
-    ＋ 検索
-    ＋ このページの先頭へ
-    ＋ AIに 質問する
-    ＋ 検索対象
-    ＋ すべて
-    ＋ ページ
-    （なくなった行：240行）
+    ＋ 自主防災組織・防災士
+    （なくなった行：1行）
 
 ### https://www.city.uwajima.ehime.jp/soshiki/18/riyousyafutann-gennmenn.html
 - 施設：宇和島市 お子様の移動支援・日中一時支援（ehime-uwajima-child-out-day-support）
 
 変わった行の例：
-    ＋ 自立支援給付費等利用者負担額の減免について - 宇和島市ホームページ ｜ 四国・愛媛 伊達十万石の城下町（福祉課）
-    ＋ 閲覧補助
-    ＋ メニュー
-    ＋ 検索
-    ＋ このページの先頭へ
-    ＋ AIに 質問する
-    ＋ 検索対象
-    ＋ すべて
-    （なくなった行：246行）
+    ＋ 自主防災組織・防災士
+    （なくなった行：1行）
 
 ### https://www.city.uwajima.ehime.jp/soshiki/18/syougaisyajyouhou13.html
 - 施設：宇和島市障害児等通所支援事業施設 あけぼの園（ehime-uwajima-akebono-child-therapy）
 
 変わった行の例：
-    ＋ 児童発達支援や放課後等デイサービスを利用するには、どうすればいいですか - 宇和島市ホームページ ｜ 四国・愛媛 伊達十万石の城下町（福祉課）
-    ＋ 閲覧補助
-    ＋ メニュー
-    ＋ 検索
-    ＋ このページの先頭へ
-    ＋ AIに 質問する
-    ＋ 検索対象
-    ＋ すべて
-    （なくなった行：246行）
+    ＋ 自主防災組織・防災士
+    （なくなった行：1行）
 
-### https://www.copainmiyahara.com/
-- 施設：こぱんはうすさくら富士宮教室（shizuoka-fujinomiya-copain-sakura-medical-therapy）
+### https://www.city.yawata.kyoto.jp/0000007561.html
+- 記事377：八幡市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ こぱんはうすさくら富士宮教室
-    ＋ 動画を再生
-    ＋ こぱんはうすさくら富士宮教室内覧会
-    ＋ 動画を再生
-    ＋ すべての動画
-    ＋ 動画を見る
-    ＋ 全チャンネル この動画
+    ＋ 就労選択支援
+    ＋ 自分に合う働き方や進路を選べるよう、作業体験や面談及びアセスメントを通じて希望、適正、必要な配慮を整理する支援を受けられます。
+    ＋ 相談支援事業所 Veleta（ベレタ） 八幡市下奈良野神30-1
+    （なくなった行：1行）
 
-### https://www.denmark-bokujyo.or.jp/
-- 施設：児童発達支援センター だいち（shizuoka-daichi）
+### https://www.city.yokosuka.kanagawa.jp/2625/g_info/l100000500.html
+- 記事139：横須賀市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 社会福祉法人
-    ＋ デンマーク牧場 福祉会
-    ＋ 心やすらぐ牧歌的風景の中で
-    ＋ ひとりひとりの尊厳を尊重した福祉活動
-    ＋ 牧場を見る 福祉施設を見る
-    ＋ おしらせ すべてのおしらせを見る →
-    ＋ お知らせ トラクター購入 → お知らせ レンタルバイク → お知らせ 第11回デンとも『ふわふわ羊毛で自分だけの羊を作ってみよう！』 → お知らせ 袋井市教育委員会の職員様方の来所 → お知らせ みずほ福祉助成財団 助成金贈呈式 → お知ら
-    ＋ 現在掲載中のおしらせはありません。
-    （なくなった行：41行）
+    ＋ 度横須賀市成年後見制度講演会
+    （なくなった行：1行）
 
-### https://www.denmark-bokujyo.or.jp/shisetsu006/daichi.html
-- 施設：児童発達支援センター だいち（shizuoka-daichi）
+### https://www.city.yurihonjo.lg.jp/_res/projects/default_project/_page_/001/003/857/r08syougaisyafukushinoshiori6.pdf
+- 施設：由利本荘市 お子様の日中一時支援（akita-yurihonjo-child-day-support）
 
 変わった行の例：
-    ＋ 社会福祉法人
-    ＋ デンマーク牧場 福祉会
-    ＋ 心やすらぐ牧歌的風景の中で
-    ＋ ひとりひとりの尊厳を尊重した福祉活動
-    ＋ 牧場を見る 福祉施設を見る
-    ＋ おしらせ すべてのおしらせを見る →
-    ＋ お知らせ トラクター購入 → お知らせ レンタルバイク → お知らせ 第11回デンとも『ふわふわ羊毛で自分だけの羊を作ってみよう！』 → お知らせ 袋井市教育委員会の職員様方の来所 → お知らせ みずほ福祉助成財団 助成金贈呈式 → お知ら
-    ＋ 現在掲載中のおしらせはありません。
-    （なくなった行：102行）
+    ＋ 指定されたページ、またはファイルは見つかりませんでした。
+    ＋ 印刷 大きな文字で印刷
+    ＋ 申し訳ありませんが、指定されたページ、またはファイルは見つかりませんでした。
+    ＋ お手数をおかけいたしますが、トップページから該当のページをお探しください。
+    ＋ 由利本荘市公式ウェブサイト
+    （なくなった行：1578行）
+
+### https://www.compass-mitsuba.com/facility/109
+- 施設：COMPASS発達支援センター三豊（kagawa-compass-mitoyo-therapy-visit）
+
+変わった行の例：
+    ＋ 【三豊】自分の気持ちを伝え、相手との距離を意識できるように！
+    ＋ こんにちは。COMPASSです。以前は周囲のお友だちの言動が気になり、活動に集中することが難しかった…
+    （なくなった行：2行）
 
 ### https://www.fukushi-greencoop.or.jp/service/630
 - 施設：ふくしサービスセンターくるみ南・那珂川（fukuoka-nakagawa-kurumi-home-out）
@@ -1429,314 +2291,362 @@
 - 施設：ふくしサービスセンターびすけっと西部（saga-ureshino-biscuit-seibu-child-home-out）
 
 変わった行の例：
-    ＋ もしも洋服に火が点いたら？
-    ＋ キャリアパス研修
-    ＋ ふくしサービスセンターＳｕｎあい
-    ＋ ～イベント、雨天決行♪～
-    （なくなった行：3行）
+    ＋ いちごの刺繍に素敵なアレンジ
+    ＋ ワーカーではありませんが、三毛さんを紹介します
+    ＋ ワーカー紹介⑥
+    ＋ 冬場の訪問介護での入浴介助♨
+    ＋ 11月の職場会議
+    ＋ 洗濯物干しを学ぶ
+    （なくなった行：6行）
 
-### https://www.hinomine-mrc.jp/files/libs/4561/202603020923417068.pdf
-- 施設：徳島赤十字ひのみね医療療育センター（tokushima-hinomine）
-- 記事422：阿南市の短期入所・日中一時支援
+### https://www.hinatabokko-hiroshima.com/ひなたぼっこ岩国
+- 施設：ひなたぼっこ岩国（児童発達支援・放課後等デイサービス）（yamaguchi-iwakuni-hinatabokko-medical-therapy）
 
 変わった行の例：
-    ＋ BINARY:3c913c716d38a84d519d2cd60b71c4c70d0994d35d277e76753cdab7ce681b22
-    （なくなった行：52行）
+    ＋ 就学前までのお子様
+    （なくなった行：1行）
 
 ### https://www.hinomine-mrc.jp/pages/106/
 - 記事72：医療的ケア児支援センター一覧・47都道府県の相談窓口
 - 記事422：阿南市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 携帯電話へのお問い合わせについて
-    ＋ 相談対応や訪問等のため、携帯電話に出られない場合があります。
-    ＋ 留守番電話にお名前・ご連絡先・ご用件をお残しください。
-    ＋ 確認後、折り返しご連絡いたします。
-    （なくなった行：1行）
+    ＋ 携帯電話（優先1） 070-5077-2666
+    ＋ 携帯電話（優先2） 080-7541-7447
+    （なくなった行：3行）
+
+### https://www.i-ryouiku.com/
+- 施設：岩手県立療育センター（iwate-ryoiku）
+
+変わった行の例：
+    ＋ 〇R8 医療型障害児入所施設 岩手県立療育センター ご利用に関するアンケート調査 結果と回答
+    （なくなった行：2行）
 
 ### https://www.ikeda-hakuaikai.org/%E9%9A%9C%E3%81%8C%E3%81%84%E8%80%85%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E5%85%90%E7%AB%A5%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E9%9A%9C%E3%81%8C%E3%81%84%E5%85%90%E5%85%A5%E6%89%80%E6%96%BD%E8%A8%AD-%E6%B1%A0%E7%94%B0%E5%AD%A6%E5%9C%92/
 - 施設：障がい児入所施設 池田学園（短期入所）（tokushima-miyoshi-ikeda-gakuen-child-stay）
 
 変わった行の例：
-    ＋ ディ月 競輪とオートレースの補助事業
-    ＋ (土, 05 12月 2026)
-    ＋ 箸蔵山荘 ゆうあいスポーツ徳島大会に参加してきました。
-    ＋ (金, 04 12月 2026)
-    （なくなった行：2行）
+    ＋ すぎのこ にこにこ １１月の活動
+    ＋ (火, 08 12月 2026)
+    ＋ きりん組 生活体験 ～ダイソー＆図書館～
+    ＋ (月, 07 12月 2026)
+    ＋ BCP訓練
+    （なくなった行：5行）
 
 ### https://www.ikeda-hakuaikai.org/%E9%9A%9C%E3%81%8C%E3%81%84%E8%80%85%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E6%88%90%E4%BA%BA%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9/%E9%9A%9C%E3%81%8C%E3%81%84%E8%80%85%E6%94%AF%E6%8F%B4%E6%96%BD%E8%A8%AD-%E7%AE%B8%E8%94%B5%E5%B1%B1%E8%8D%98/
 - 施設：箸蔵山荘 多機能型通所支援事業所ひまわり（tokushima-miyoshi-himawari-child-therapy）
 
 変わった行の例：
-    ＋ ディ月 競輪とオートレースの補助事業
-    ＋ (土, 05 12月 2026)
-    ＋ 箸蔵山荘 ゆうあいスポーツ徳島大会に参加してきました。
-    ＋ (金, 04 12月 2026)
-    （なくなった行：2行）
+    ＋ すぎのこ にこにこ １１月の活動
+    ＋ (火, 08 12月 2026)
+    ＋ きりん組 生活体験 ～ダイソー＆図書館～
+    ＋ (月, 07 12月 2026)
+    ＋ BCP訓練
+    （なくなった行：5行）
 
 ### https://www.kaigokensaku.mhlw.go.jp/12/index.php?JigyosyoCd=1272902279-00&ServiceCd=110&action_kouhyou_detail_001_kani=true
 - 施設：訪問介護たまゆら（chiba-kamagaya-tamayura-home）
 
 変わった行の例：
-    ＋ 59人＜35.5人＞
+    ＋ 59人＜35.6人＞
     （なくなった行：1行）
 
 ### https://www.kodoen.or.jp/children/egao
 - 施設：こども支援センター えがお（放課後等デイサービスにこにこ・短期入所）（fukui-echizen-egao-kids-day）
 
 変わった行の例：
-    ＋ 情報公開 (195)
-    ＋ ヒヤリハット報告 (195)
+    ＋ トピック (427)
+    （なくなった行：1行）
+
+### https://www.minnanoouchi.net/
+- 施設：児童発達支援・放課後等デイサービス みんなのおうち（ehime-matsuyama-minnanoouchi-medical-therapy）
+
+変わった行の例：
+    ＋ 11月のアルバムを更新しました！
+    ＋ 10月のアルバムを更新しました
+    （なくなった行：1行）
+
+### https://www.misasakai.or.jp/
+- 施設：重症児・者福祉医療施設 鈴が峰 短期入所（hiroshima-suzugamine-medical-shortstay）
+
+変わった行の例：
+    ＋ Every person has an important story to tell.
+    ＋ すべての人に
+    ＋ 大切な物語がある
+    ＋ 広島・大阪・関東エリアで
+    ＋ 総合福祉施設の運営をおこなう
+    ＋ 社会福祉法人三篠会
+    ＋ 採用情報
+    ＋ 施設一覧
+    （なくなった行：43行）
+
+### https://www.misasakai.or.jp/disclosure/
+- 施設：重症児・者福祉医療施設 鈴が峰 短期入所（hiroshima-suzugamine-medical-shortstay）
+
+変わった行の例：
+    ＋ 情報開示
+    ＋ INFORMATION DISCLOSURE
+    ＋ HOME
+    ＋ 情報開示
+    ＋ 情報開示
+    ＋ 定款
+    ＋ 役員及び評議の報酬規程
+    ＋ 役員名簿
+    （なくなった行：43行）
+
+### https://www.nyuzen-shakyo.org/helper/
+- 施設：入善町社会福祉協議会 訪問介護ほほえみ（toyama-nyuzen-shakyo-hohoemi-child-home）
+
+変わった行の例：
+    （なくなった行：1行）
+
+### https://www.okazaki-fukushi.or.jp/service/shogaisha/ichiji
+- 施設：にじの家（日中一時支援）（aichi-okazaki-niji-no-ie-medical-day）
+
+変わった行の例：
+    ＋ 高齢者 とはなす共通 元気ハツラツ！出張測定
+    ＋ こども こども支援センターつむぎ（放デイ） 外食体験に行きました！
+    ＋ 朝晩の寒さも日に日に増し、冬らしい季節となりました。
+    ＋ ちょっぴり風の強かった日に、つむぎのみんなで喫茶ラオンに外食体…
+    ＋ 障がい者 【のぞみの家 生活】11月の運動プログラムを行いました⛹️‍♀️⛹️‍♂️
+    ＋ に運動プログラムを行いました。
+    ＋ まずはコースを作った皆さんによる開始の宣言です🎤
+    ＋ 続いて職員…
+    （なくなった行：17行）
+
+### https://www.pitti-patti.com/hanare/
+- 施設：短期入所事業所 はなれ（hokkaido-kushiro-hanare-child-shortstay）
+
+変わった行の例：
+    ＋ 短期入所事業所
+    ＋ 短期入所事業所 はなれでは
+    ＋ 「今日も一日、楽しくて有意義な時間を過ごす」の理念に則り
+    ＋ 利用者様の自己実現を
+    ＋ 目指しています。
+    ＋ 定員６名！低料金を実現しました。
+    ＋ ご宿泊はもちろん、日中のアクティビティも提供します。障がい者・障がい児ともに利用することが可能です。
+    ＋ 同性介護による配慮あるケアを行います。
+    （なくなった行：23行）
+
+### https://www.pref.ehime.jp/page/2205.html
+- 施設：愛媛県立子ども療育センター（ehime-kodomo-ryoiku）
+
+変わった行の例：
+    ＋ 度募集要項 [PDFファイル／145KB]
+    （なくなった行：1行）
+
+### https://www.pref.fukushima.lg.jp/sec/21810a/tankinyuushozigyou.html
+- 施設：福島県総合療育センター（fukushima-general-therapy-center）
+
+変わった行の例：
+    ＋ 日中一時支援・短期入所 受け入れのご案内 [PDFファイル／333KB]
+    ＋ 度短期入所・日中一時支援アンケート結果 [PDFファイル／131KB]
     （なくなった行：2行）
 
-### https://www.mamahagtakasaki.com/
-- 施設：ままはぐ高崎緑事業所（gunma-takasaki-mamahag-midori-pimd-medical-therapy）
-
-変わった行の例：
-    ＋ 居宅介護「こっこすてっぷ」 スタート！ページを公開しました
-    ＋ 6 時間前
-    （なくなった行：1行）
-
-### https://www.metasekoia.com/
-- 施設：ロンディーネの杜（NPO法人燕メタセコイアの会）（niigata-tsubame-rondine-medical-child-therapy）
-
-変わった行の例：
-    ＋ 秋を感じよう🍂
-    ＋ 秋の運動会🚩
-    ＋ エアートランポリン🎵
-    ＋ 秋の飾り制作🍂その２
-    ＋ 秋の飾り制作🍂
-    （なくなった行：5行）
-
-### https://www.nagaoka-shakyo.or.jp/kaigo/
-- 施設：デイサービスセンターサンパルコなかのしま 日中一時支援（niigata-nagaoka-sanparuko-child-day）
-
-変わった行の例：
-    ＋ ４月採用（与板支所）
-    ＋ 受付員
-    ＋ 試験案内（受付員）
-    ＋ 管理員
-    ＋ 試験案内（管理員）
-    （なくなった行：1行）
-
-### https://www.nagaoka-shakyo.or.jp/kaigo/kayoi-2/%E6%97%A5%E4%B8%AD%E4%B8%80%E6%99%82%E6%94%AF%E6%8F%B4%EF%BC%88%E3%83%87%E3%82%A4%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%EF%BC%89/
-- 施設：デイサービスセンターサンパルコなかのしま 日中一時支援（niigata-nagaoka-sanparuko-child-day）
-
-変わった行の例：
-    ＋ ４月採用（与板支所）
-    ＋ 受付員
-    ＋ 試験案内（受付員）
-    ＋ 管理員
-    ＋ 試験案内（管理員）
-    （なくなった行：1行）
-
-### https://www.nara-sfj.or.jp/wakakusa
-- 施設：わかくさ愛育園 さくらキッズ・ポコッチェリ（nara-wakakusa-aiikuen-therapy）
-
-変わった行の例：
-    ＋ こども性暴力防止法の施行に伴う取り組みについて
-
-### https://www.npo-ohisama.net/contact.html
-- 施設：NPO法人おひさま 日中一時支援（fukui-takahama-ohisama-day）
-
-変わった行の例：
-    ＋ 担当者
-    ＋ 高浜町地域福祉総合センター いぶき１階
-    ＋ 電話：0770-50-9005
-    ＋ 月～金曜日10：00～16：00まで営業
-    （なくなった行：4行）
-
-### https://www.npo-ohisama.net/work.html
-- 施設：NPO法人おひさま 日中一時支援（fukui-takahama-ohisama-day）
-
-変わった行の例：
-    ＋ ≪児童発達支援≫ 2026年12月現在 休止中
-    ＋ ・月～土曜の 〜 ＊学校終了後～ まで／長期休み時は ～ まで利用可
-    ＋ 住所：高浜町宮崎67-1-1
-    ＋ Mail：house.2018@iris.eonet.ne.jp
-    ＋ 事務所〒919-2225福井県大飯郡高浜町宮崎67-4-1
-    ＋ 高浜町地域福祉総合センター いぶき２階
-    ＋ ・デイ開所前 ～ まで
-    ＋ 福祉サービスの利用計画作成や調整を行なっています。
-    （なくなった行：18行）
-
-### https://www.pref.fukuoka.lg.jp/contents/iryougatatannkinyuusyoitirann.html
-- 記事392：春日市の短期入所・日中一時支援
-- 記事393：筑紫野市の短期入所・日中一時支援
-- 記事410：太宰府市の短期入所・日中一時支援
-- 記事411：古賀市の短期入所・日中一時支援
-- 記事412：小郡市の短期入所・日中一時支援
-- 記事413：行橋市の短期入所・日中一時支援
-- 記事414：中間市の短期入所・日中一時支援
-
-変わった行の例：
-    ＋ 医療型短期入所事業所一覧（ 現在） [Excelファイル／18KB]
-    ＋ 医療型短期入所事業所一覧（ 現在） [PDFファイル／210KB]
-    （なくなった行：1行）
-
-### https://www.pref.gifu.lg.jp/page/13518.html
+### https://www.pref.gifu.lg.jp/page/6343.html
 - 施設：岐阜県立希望が丘こども医療福祉センター（gifu-kibougaoka-short-day）
-- 施設：児童発達支援センターきらり（gifu-kirari-child-development）
+- 記事131：岐阜市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 気象警報発令時の外来診療について（ 更新）
-    ＋ 岐阜市内でレベル3以上の警報発令時は、外来診療を中止する場合があります。情報に注意し来所の判断は慎重にしてください。
-    ＋ センター内に浸水等、安全が確保できない場合は、外来診療を中止します。
-    ＋ ご不明の点或いは判断に迷われる場合は、電話でご確認ください。
-    ＋ 上記のほか、外来診療について新たに情報更新をした場合には、ホームページに掲載するとともに、センター内の掲示板でもお知らせします。
-    ＋ 【直通電話番号】
-    ＋ 整形外科・小児整形外科 058-233-7175
-    ＋ 小児科 058-233-7110
-
-### https://www.pref.gunma.jp/page/19809.html
-- 施設：群馬県立しろがね学園（gunma-shirogane）
-
-変わった行の例：
-    ＋ 当園は、県内産木材を用いた暖かみのある建物となっており、体をいっぱいに使って遊べる大型遊具、自然に囲まれた憩いの庭、芝生が気持ちいい中庭等があります。休日には、サッカーや野球等も行い、入所児童たちは楽しく遊びながら日々成長しています。
-    ＋ 私たちの生活に欠かせない「食」。しろがね学園では専任の管理栄養士と調理師により、バランスの取れた見た目も鮮やかな美味しい食事が毎日提供されています。
-    ＋ 祝日や行事の際には内容に合わせた特別メニューの提供もしており、入所児童の生活がより豊かになるような食事の工夫がされています。
-    ＋ また、疾病のある児童や摂食機能の未熟な児童など、一人ひとりに合わせて食事に関する特別なニーズにも対応しています。
-    ＋ 学園の行事食、食育事業等についてはこちらをご覧ください
-    ＋ ≪ 学園の食事について - 群馬県ホームページ(しろがね学園) ≫
-    ＋ 学ぶ
-    ＋ 入所児童は日中、隣接する群馬県立しろがね特別支援学校に通学しています。
+    ＋ ●下記のファイルをご覧ください。
+    ＋ 宿泊予約状況 [PDFファイル／179KB] 日帰り予約状況 [PDFファイル／165KB]
     （なくなった行：2行）
 
-### https://www.pref.miyazaki.lg.jp/shogaifukushi/kurashi/shogaisha/20220626092642.html
-- 記事72：医療的ケア児支援センター一覧・47都道府県の相談窓口
-- 記事253：都城市の短期入所・日中一時支援
+### https://www.pref.ibaraki.jp/hokenfukushi/shofuku/jiritsu/shofuku/e/01_jigyoushomuke/04_tannkyuuinn.html
+- 記事434：たんの吸引ができるヘルパーさんとは？
 
 変わった行の例：
+    ＋ 度介護職員等によるたんの吸引等の実施のための研修会（茨城県介護福祉士会ホームページ）（外部サイトへリンク） ※今年度の研修は終了いたしました。
+    ＋ 登録免許税法施行規則による不動産使用証明書申請のご案内
+    ＋ 定款変更認可等の手続き
     （なくなった行：1行）
 
-### https://www.pref.yamanashi.jp/akbn-iryo/54083608629.html
-- 施設：山梨県立あけぼの医療福祉センター（yamanashi-akebono）
+### https://www.pref.miyagi.jp/soshiki/syoufuku/ikea-tankinyusyo.html
+- 施設：仙台エコー医療療育センター 医療型短期入所・日中一時支援（miyagi-sendai-echo-medical-shortstay-day）
 
 変わった行の例：
-    ＋ 監査委員事務局
-    （なくなった行：1行）
-
-### https://www.pref.yamanashi.jp/akbn-iryo/90232332119.html
-- 施設：山梨県立あけぼの医療福祉センター（yamanashi-akebono）
-
-変わった行の例：
-    ＋ 監査委員事務局
-    （なくなった行：1行）
-
-### https://www.qoler.jp/bambino/
-- 施設：児童発達支援センター クオラバンビーノ（kagoshima-satsuma-qoler-bambino-therapy）
-
-変わった行の例：
-    ＋ 【2026年度】12月給食献立予定表
-    ＋ 【2026年度】12月活動予定表
     （なくなった行：2行）
 
-### https://www.saitamaken-npo.net/database/kyoudou/group.php?id=110802151602&mode=detail
-- 施設：NPO法人ひかり（障害児（者）生活サポート・移動支援）（saitama-kazo-hikari-child-mobility）
+### https://www.pref.miyagi.jp/soshiki/syoufuku/ikeasoudansenntertirufa.html
+- 記事259：石巻市の短期入所・日中一時支援
+- 記事290：大崎市の短期入所・日中一時支援
 
 変わった行の例：
-    ＋ 「特定非営利活動法人ひかり」詳細画面：埼玉県NPO情報ステーション NPOコバトンびん
-    ＋ コンテンツにジャンプ
-    ＋ 使い方
-    ＋ サイトマップ
-    ＋ サイト内検索
-    ＋ トップページ > 特定非営利活動法人ひかり
-    ＋ 特定非営利活動法人ひかり
-    ＋ 団体の種類：
-    （なくなった行：4行）
+    （なくなった行：2行）
 
-### https://www.saitamaken-npo.net/database/kyoudou/group.php?id=150914150614&mode=detail
-- 施設：ヘルパーステーションなないろ（居宅介護・同行援護・行動援護）（saitama-kazo-nanairo-child-home-behavior-mobility）
+### https://www.pref.nara.lg.jp/n064/51301.html
+- 施設：国立病院機構 奈良医療センター 医療型短期入所（nara-medical-center-shortstay）
 
 変わった行の例：
-    ＋ 「特定非営利活動法人なないろ」詳細画面：埼玉県NPO情報ステーション NPOコバトンびん
-    ＋ コンテンツにジャンプ
-    ＋ 使い方
-    ＋ サイトマップ
-    ＋ サイト内検索
-    ＋ トップページ > 特定非営利活動法人なないろ
-    ＋ 特定非営利活動法人なないろ
-    ＋ 団体の種類：
-    （なくなった行：4行）
+    ＋ 奈良県医療的ケア児等実態調査の結果概要について
 
-### https://www.sanin-kateigakuin.jp/establishment/handicapped
-- 施設：短期入所事業所 松江学園（お子様の短期入所）（shimane-matsue-matsuegakuen-child-shortstay）
+### https://www.pref.shiga.lg.jp/kensou/19242.html
+- 施設：滋賀県立総合病院 療育センター・こども棟（shiga-general-hospital-therapy）
 
 変わった行の例：
-    ＋ 調理員募集
-
-### https://www.sanin-kateigakuin.jp/establishment/handicapped/living/matsuegakuen
-- 施設：短期入所事業所 松江学園（お子様の短期入所）（shimane-matsue-matsuegakuen-child-shortstay）
-
-変わった行の例：
-    ＋ 調理員募集
-
-### https://www.smid-huu.com/
-- 施設：SMiDデイサービスふう（NPO法人キャリーグレース）（niigata-myoko-smid-huu-medical-child-therapy）
-
-変わった行の例：
-    ＋ ​皆様からの暖かいご支援のおかげで、よりよい社会をづくりに貢献できると信じております。今後とも、引き続きご支援ご協力を賜りますようお願い申し上げます。
+    ＋ 電話番号：077-583-2125
     （なくなった行：1行）
 
-### https://www.smid-niji.com/
+### https://www.pref.shiga.lg.jp/mccs/shinryo/ryoiku/107861.html
+- 施設：滋賀県立総合病院 療育センター・こども棟（shiga-general-hospital-therapy）
+
+変わった行の例：
+    ＋ 電話番号：077-583-2125
+    （なくなった行：1行）
+
+### https://www.pref.tochigi.lg.jp/e04/shounimansei/ikeajiresupaito.html
+- 施設：栃木県 医療的ケア児等在宅レスパイト事業（訪問看護）（tochigi-pref-medical-care-child-home-respite）
+- 施設：宇都宮市 医療的ケア児在宅レスパイト事業（訪問看護）（tochigi-utsunomiya-medical-care-child-home-respite）
+- 記事70：レスパイト入院とショートステイの違い・どちらを使う？
+- 記事315：那須塩原市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ ご利用について
+    ＋ 定期的な訪問看護の利用時間につなげて利用することもできます。
+    ＋ ご家族の代わりに見守りとケアを行うため、入浴や外出などの人手を要する利用はできません。
+    （なくなった行：1行）
+
+### https://www.pref.toyama.jp/1209/kurashi/kenkou/shougaisha/jigyousha/kj00008459.html
+- 施設：氷見市社会福祉協議会 訪問介護事業所（toyama-himi-shakyo-home-out）
+- 施設：氷見市障害者福祉センター 我家（わぎえ）（toyama-himi-wagie-therapy）
+- 施設：魚津市 お子様の通所支援・利用者負担と食費の助成（toyama-uozu-child-therapy-fee-support）
+
+変わった行の例：
+    ＋ 地域活動支援センター
+
+### https://www.rehab-hiroshima.org/wakaba/
+- 施設：わかば療育園 短期入所（hiroshima-wakaba-shortstay）
+
+変わった行の例：
+    （なくなった行：1行）
+
+### https://www.sakuraclinic.org/publics/index/18/
+- 施設：小児デイサービス さくらっ子（wakayama-kainan-sakurakko-pimd-medical-therapy）
+
+変わった行の例：
+    ＋ ( ・ 247KB)
+    ＋ ( ・ 313KB)
+    ＋ ( ・ 266KB)
+    ＋ ( ・ 352KB)
+    ＋ ( ・ 491KB)
+
+### https://www.smid-niji.com/services-1
 - 施設：SMiDデイサービスにじ（一般社団法人ふぇりーちぇ）（niigata-shibata-smid-niji-severe-child-therapy）
 
 変わった行の例：
-    ＋ ＳＭｉＤデイサービスにじ
-    ＋ ​ 度 放課後等デイサービス
-    （なくなった行：2行）
+    ＋ 新潟県新発田市の自然豊かな旧保育園で
+    （なくなった行：1行）
 
 ### https://www.soramame-sky.com/
 - 施設：ことばの教室そらまめキッズ東餅田（kagoshima-aira-soramame-higashimochida-therapy）
 
 変わった行の例：
-    ＋ ・ 📖 読むのが苦手な子にできる「4つの支援」 文字を一つずつ拾って読む、行を飛ばしてしまう、音読
+    ＋ 気持ちの切り替えが苦手な子どもへの対応は？家庭でできる支援方法をご紹介！
     （なくなった行：1行）
+
+### https://www.soyokaze-kagoshima.jp/search/detail/538
+- 施設：ことばの教室そらまめキッズ東餅田（kagoshima-aira-soramame-higashimochida-therapy）
+
+変わった行の例：
+    ＋ 放課後等デイサービス花の木カノン
+    ＋ 放課後等デイサービス花の木カノン
+    ＋ 鹿児島県鹿児島市真砂本町56-12
+    ＋ https://shirahatokai.jp/
+    （なくなった行：3行）
+
+### https://www.tajimi-hospital.jp/
+- 施設：岐阜県立多治見病院 医療型短期入所（gifu-tajimi-pref-hospital-medical-shortstay）
+
+変わった行の例：
+    ＋ 【重要】病床ひっ迫に伴う受診に関するお願い
+    ＋ 人工呼吸器スポット点検に関する一般競争入札公告
+    ＋ 負荷心筋シンチ関連装置の購入に関する一般競争入札公告
+    ＋ MRI/TRUS 3D-融合画像ガイド下経会陰式前立腺生検システムの購入に関する一般競争入札公告
+    （なくなった行：3行）
 
 ### https://www.takamatsushi-shakyo.or.jp/use/nursing-insurance/handicap.html
 - 施設：高松市社会福祉協議会 居宅介護・移動支援（kagawa-takamatsu-shakyo-home）
 
 変わった行の例：
-    ＋ 香南デイサービス
-    ＋ いつまでも住み慣れた地域で生きがいを感じながら元気に暮らせるように香南デイサービス職員一同一丸と...
-    （なくなった行：2行）
+    ＋ 訪問看護
+    ＋ 看護師等が主治医の指示を受けて本人の居宅を訪れ、療養上の世話や必要な診療の補助を行います。具体的...
+    ＋ 国分寺デイサービス
+    ＋ 四国八十八か所の八十番札所国分寺があり、盆栽とオリーブの町、国分寺町に立地しています。 バリアフリ...
+    （なくなった行：4行）
 
 ### https://www.tochinomi.or.jp/
 - 施設：とちのみホームヘルプサービス（tochigi-sano-tochinomi-home-helper）
 
 変わった行の例：
-    ＋ 第二とちのみ学園 【第二とちのみ学園】おいしいら～めん♪
-    ＋ その他 もりのひろば さのまると一緒にクリスマスを楽しみました。
-    ＋ こなかの森 献立の紹介。
-    （なくなった行：3行）
+    ＋ フロム浅沼 フロム農園で【白菜】を収穫しました！
+    （なくなった行：1行）
 
 ### https://www.tochinomi.or.jp/%E7%AC%AC%EF%BC%92%E3%81%A8%E3%81%A1%E3%81%AE%E3%81%BF%E5%AD%A6%E5%9C%92%E6%95%B4%E5%82%99%E5%B7%A5%E4%BA%8B%E3%80%80%E9%80%B2%E6%8D%97%E7%8A%B6%E6%B3%81%EF%BC%88%EF%BC%94%E6%9C%88%E6%9C%AB%E7%8F%BE/
 - 施設：第二とちのみ学園 短期入所（tochigi-sano-daini-tochinomi-shortstay）
 
 変わった行の例：
-    ＋ 【第二とちのみ学園】おいしいら～めん♪
-    ＋ もりのひろば さのまると一緒にクリスマスを楽しみました。
-    ＋ 運動会！
-    ＋ とちぎ花センター🌸
-    ＋ こなかの森 (92)
-    ＋ その他 (3)
-    ＋ 第二とちのみ学園 (4)
-    ＋ 2026年12月 (5)
-    （なくなった行：8行）
+    ＋ フロム農園で【白菜】を収穫しました！
+    ＋ フロム浅沼 (20)
+    ＋ 2026年12月 (6)
+    （なくなった行：3行）
 
 ### https://www.tochinomi.or.jp/category/home_help/
 - 施設：とちのみホームヘルプサービス（tochigi-sano-tochinomi-home-helper）
 
 変わった行の例：
-    ＋ 【第二とちのみ学園】おいしいら～めん♪
-    ＋ もりのひろば さのまると一緒にクリスマスを楽しみました。
-    ＋ 運動会！
-    ＋ とちぎ花センター🌸
-    ＋ こなかの森 (92)
-    ＋ その他 (3)
-    ＋ 第二とちのみ学園 (4)
-    ＋ 2026年12月 (5)
-    （なくなった行：8行）
+    ＋ フロム農園で【白菜】を収穫しました！
+    ＋ フロム浅沼 (20)
+    ＋ 2026年12月 (6)
+    （なくなった行：3行）
+
+### https://www.toyama-reha.or.jp/?tid=100149
+- 施設：富山県リハビリテーション病院・こども支援センター（toyama-reha-kodomo）
+
+変わった行の例：
+    ＋ 関係機関の職員を対象に、専門スタッフが相談・支援を行っています。
+    （なくなった行：1行）
+
+### https://www.wbgt.env.go.jp/
+- 記事75：障害児の夏休みをどう乗りきる？使える支援まとめ
+
+変わった行の例：
+    ＋ 17時発表
+    （なくなった行：1行）
+
+### https://y-and.com/shop_unico_aoji/
+- 施設：放課後等デイサービス ゆにこ青地（shiga-kusatsu-unico-aoji-medical-child-therapy）
+
+変わった行の例：
+    ＋ ゆにこ青地 ～地域交流～
+    ＋ ゆにこ青地 職員AED研修
+    （なくなった行：2行）
+
+### https://yuzu-reha.jp/carestep/
+- 施設：ゆずりはcare step（tokushima-yuzuriha-care-step-medical-after-school）
+
+変わった行の例：
+    （なくなった行：2行）
+
+### https://yuzu-reha.jp/category/news/
+- 施設：ゆずりはplus（重症心身障害児）（tokushima-yuzuriha-plus-smid）
+
+変わった行の例：
+    ＋ 12月のわんぱく教室スケジュール
+    （なくなった行：2行）
+
+### https://yuzu-reha.jp/yuzuriha-plus-smid/
+- 施設：ゆずりはplus（重症心身障害児）（tokushima-yuzuriha-plus-smid）
+
+変わった行の例：
+    （なくなった行：2行）
+
+### https://zaitaku-mirai.jp/
+- 記事72：医療的ケア児支援センター一覧・47都道府県の相談窓口
+- 記事363：各務原市の短期入所・日中一時支援
+
+変わった行の例：
+    ＋ 第3報（マナブル再開のお知らせ）
+    （なくなった行：1行）
 
 ## 読めなかったページ（2回つづけて）
 
@@ -1753,10 +2663,6 @@
     - 施設：障がい者支援施設ほくと 日中一時支援（akita-city-hokuto-child-day）
 - https://a-canon.jp/jigyo.html（HTTP 404）
     - 施設：グッドジョブセンター（GJC）かのん（tokushima-naruto-gjc-kanon-child-day-stay）
-- https://ai-homecare.co.jp/（URLError: <urlopen error timed out>）
-    - 施設：ヘルパーステーション紫苑（hyogo-nishinomiya-shion-home）
-- https://ai-homecare.co.jp/nursing（URLError: <urlopen error timed out>）
-    - 施設：ヘルパーステーション紫苑（hyogo-nishinomiya-shion-home）
 - https://asumikaigo.com/company/（HTTP 403）
     - 施設：あすみ訪問介護事業所（tokushima-anan-asumi-home-out）
 - https://asumikaigo.com/feature/home-care/（HTTP 403）
@@ -1810,10 +2716,6 @@
 - https://koma2.or.jp/ikuseikai/pages/service_03itomachi.html（URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid f）
     - 施設：サービスセンターいとまち 日中一時支援（ishikawa-komatsu-itomachi-day）
     - 記事450：小松市の短期入所・日中一時支援
-- https://kotoha-s.com/（HTTP 403）
-    - 施設：医療型特定短期入所施設 さくら（kagoshima-city-sakura-medical-shortstay）
-- https://kotoha-s.com/sakuracarefactry/（HTTP 403）
-    - 施設：医療型特定短期入所施設 さくら（kagoshima-city-sakura-medical-shortstay）
 - https://kyoto-hananoki.jp/bussiness/（URLError: <urlopen error timed out>）
     - 施設：はなのき放課後等デイサービス（花ノ木医療福祉センター）（kyoto-kameoka-hananoki-pimd-after-school）
 - https://kyoto-hananoki.jp/medical-care/bussiness/（URLError: <urlopen error timed out>）
@@ -1821,6 +2723,8 @@
     - 記事364：亀岡市の短期入所・日中一時支援
 - https://kyoto-hananoki.jp/medical-care/guide/（URLError: <urlopen error timed out>）
     - 施設：花ノ木医療福祉センター（hananoki）
+- https://machinaka-care.city.toyama.lg.jp/mnr/mn-resouce/mnrDtl.aspx?schkb=care&bid=444（ConnectionResetError: [Errno 104] Connection reset by peer）
+    - 施設：このゆびとーまれ（富岡町）（toyama-city-konoyubi-tomioka-child-therapy-day）
 - https://miyazaki.hosp.go.jp/pdf/R7.jikohyouka.pdf（HTTP 404）
     - 施設：国立病院機構 宮崎病院 通所施設「太陽」・一時支援（miyazaki-nho-hospital-day-stay）
 - https://n-kikansoudan.net/ro_kobayashi-3/（HTTP 403）
@@ -1838,10 +2742,6 @@
     - 施設：にじいろ診療所 日中のみの医療型短期入所（nagasaki-sasebo-nijiiro-clinic-medical-day-shortstay）
 - https://npo-fukurou.org/service/（HTTP 503）
     - 施設：ふくろうヘルパーステーション（chiba-asahi-fukurou-child-home-out）
-- https://ota.jadecom.or.jp/child-day/（URLError: <urlopen error timed out>）
-    - 施設：越前町児童デイサービスセンター すてっぷ（fukui-echizen-step-child-day）
-- https://ota.jadecom.or.jp/child-day/faq.html（URLError: <urlopen error timed out>）
-    - 施設：越前町児童デイサービスセンター すてっぷ（fukui-echizen-step-child-day）
 - https://peraichi.com/landing_pages/view/kanazawahibari/（HTTP 403）
     - 施設：金沢ゆとり学園 ひばり教室（ishikawa-kanazawa-yutori-hibari-pimd-medical-therapy）
 - https://pref.oita.jp/uploaded/attachment/2215421.pdf（HTTP 404）
@@ -1879,17 +2779,6 @@
 - https://web.pref.hyogo.lg.jp/kf16/documents/20260901_nan_houkan.pdf（HTTP 404）
     - 施設：西宮すなご医療福祉センター 訪問看護ステーションつくし（hyogo-nishinomiya-sunago-tsukushi-visit）
     - 施設：リニエ訪問看護ステーションキッズ西宮（hyogo-nishinomiya-rinie-kids-visit）
-- https://www.airc.or.jp/cms/wp-content/uploads/2025/06/2025_gyoumugaiyou2.pdf（URLError: <urlopen error timed out>）
-    - 施設：秋田県立医療療育センター（akita-medical-ryoiku）
-- https://www.airc.or.jp/corazon/（URLError: <urlopen error timed out>）
-    - 記事72：医療的ケア児支援センター一覧・47都道府県の相談窓口
-    - 記事457：横手市の短期入所・日中一時支援
-- https://www.airc.or.jp/corazon/i-link/（URLError: <urlopen error timed out>）
-    - 記事154：秋田市の短期入所・日中一時支援
-- https://www.airc.or.jp/departments/ryouiku/ryouikukanren/ikusei/hattatsushiencenter/（URLError: <urlopen error timed out>）
-    - 施設：秋田県立医療療育センター（akita-medical-ryoiku）
-- https://www.airc.or.jp/guide/shortstay/（URLError: <urlopen error timed out>）
-    - 施設：秋田県立医療療育センター（akita-medical-ryoiku）
 - https://www.ana.co.jp/ja/jp/guide/flight_service_info/assist/discount/（TimeoutError: The read operation timed out）
     - 記事89：障害児と旅行・おでかけ
 - https://www.asahinosato.net/olive-2/（HTTP 403）
@@ -2009,6 +2898,8 @@
     - 記事334：半田市の短期入所・日中一時支援
 - https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/004/203/juushoushinshinshougaiji.pdf（HTTP 404）
     - 記事334：半田市の短期入所・日中一時支援
+- https://www.city.hanno.lg.jp/material/files/group/26/hannosyougaifukusinotebiki.pdf（HTTP 404）
+    - 記事480：飯能市の短期入所・日中一時支援
 - https://www.city.hanno.lg.jp/soshikikarasagasu/kenkohukusibu/shogaifukushika/5839.html（HTTP 404）
     - 記事480：飯能市の短期入所・日中一時支援
 - https://www.city.hikari.lg.jp/material/files/group/67/R6teikyoujigyousyo.pdf（HTTP 404）
@@ -2509,6 +3400,8 @@
     - 施設：愛仁会リハビリテーション病院 小児病床「ひまわり」（短期入院・レスパイト入院）（osaka-takatsuki-aijinkai-reha-child-respite-stay）
 - https://www.city.tanabe.lg.jp/shougaifukushi/service-riyou.html（HTTP 404）
     - 記事287：田辺市の短期入所・日中一時支援
+- https://www.city.tochigi.lg.jp/uploaded/attachment/14274.pdf（HTTP 404）
+    - 記事245：栃木市の短期入所・日中一時支援
 - https://www.city.tochigi.lg.jp/uploaded/attachment/58487.pdf（HTTP 404）
     - 記事245：栃木市の短期入所・日中一時支援
 - https://www.city.tochigi.lg.jp/uploaded/attachment/64226.pdf（too large）
@@ -2608,6 +3501,8 @@
     - 記事239：八千代市の短期入所・日中一時支援
 - https://www.city.yachiyo.lg.jp/uploaded/attachment/44772.pdf（HTTP 404）
     - 記事239：八千代市の短期入所・日中一時支援
+- https://www.city.yaizu.lg.jp/documents/13252/20260302151505.pdf（HTTP 404）
+    - 記事289：焼津市の短期入所・日中一時支援
 - https://www.city.yamaguchi.lg.jp/uploaded/attachment/102481.pdf（HTTP 404）
     - 施設：まえば小児科こども支援事業所（小郡）（yamaguchi-yamaguchi-maeba-ogori-child-therapy-day）
 - https://www.city.yatsushiro.lg.jp/kiji00323438/3_23438_132854_up_my4ndl5s.pdf（HTTP 404）
@@ -2711,6 +3606,10 @@
     - 記事467：医療的ケア児の付き添い入院がつらいとき
 - https://www.pref.fukuoka.lg.jp/uploaded/attachment/243129.pdf（HTTP 404）
     - 記事467：医療的ケア児の付き添い入院がつらいとき
+- https://www.pref.fukuoka.lg.jp/uploaded/attachment/276087.pdf（HTTP 404）
+    - 施設：久山療育園 重症児者医療療育センター 短期入所（fukuoka-hisayama-ryoikuen-medical-child-shortstay）
+    - 施設：小さなさんかく（医療型特定短期入所）（fukuoka-hakata-chiisana-sankaku-medical-day-shortstay）
+    - 施設：医療型特定短期入所 小さなあしあと（fukuoka-munakata-chiisana-ashiato-medical-day-shortstay）
 - https://www.pref.fukuoka.lg.jp/uploaded/life/769233_62482202_misc.pdf（HTTP 404）
     - 記事91：補装具で子どもの車いす・バギーを作るには？費用と流れ
 - https://www.pref.fukushima.lg.jp/sec/21810a/r5houkagodayhidamari.html（HTTP 404）
